@@ -64,7 +64,9 @@ Slutdokumentet byggs i Word från kursledningens mall. Kursens uppgiftsinstrukti
 ## Innehåll i mappen
 
 - [Personlig kursplan](personlig-kursplan.md) – läsning kopplad till kursens delmoment.
-- `Bilder/` – kursrelaterade bilder.
+- `Bilder/` – kursrelaterade bilder. Föreläsningsbilder ligger i en mapp per datum (`ÅÅMMDD`).
+- `Analys/forelasningar/` – sammanfattningar av föreläsningar:
+  - [2026-12-01: data för AI i den egna organisationen](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/Analys/forelasningar/forelasning-261201-data.md)
 - `kursplan/` – kursplan och kursdokument.
 - `kursplattform/` – skärmbild från kursens Canvas-plattform: [AI101A HT26 i Canvas](kursplattform/kursplattform.jpg).
 - [`litteratur/`](litteratur/) – litteratur, källor och analyser:

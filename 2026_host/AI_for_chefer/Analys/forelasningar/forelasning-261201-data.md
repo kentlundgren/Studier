@@ -1,0 +1,63 @@
+# Föreläsning 2026-12-01: data för AI i den egna organisationen
+
+**Kurs:** AI101A, AI för chefer och ledare (HKR) · **Tid:** kl. 10–12, Zoom · **Seminariets sidfot:** ”AI & Data för chefer och ledare | Seminarium & Workshop”
+
+**Underlag:** tre föreläsningsbilder, sparade under föreläsningens första 20 minuter. Sammanfattningen återger det som står på bilderna, inte det som sades muntligt. Ordförklaringar märkta *(förklaring)* är tillagda och står inte på bilderna.
+
+**Tema enligt [kursschemat](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/kursplan/Schema/SchemaICAL.ics):** Vilken data har du i din organisation? Hur använder du den idag? Hur skulle du vilja använda den?
+
+## Bild 1: Sennerstens datalandskap och innovation i det (2013–2021)
+
+[Visa bild 1](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_01.jpg)
+
+- Rubriken kopplar föreläsarens datalandskap och innovationsarbete till perioden 2013–2021.
+- Bilden visar en webbsida från CSIRO, på sidan beskriven som Australiens nationella forskningsmyndighet, om **VoxelNET**, en ”4D data integration platform” inom gruvdrift.
+- Enligt sidan skapar VoxelNET virtuella, datarika avbildningar av verkliga processer och platser och kör simuleringar på dem. Insikterna ska kunna förbättra gruvdriften, bland annat processernas effektivitet.
+- Illustrationerna visar drönare över ett dagbrott och i en gruvmiljö som delvis återges som kuber, samt en jordglob indelad i rutor.
+- Sidans adress på bilden: `https://www.csiro.au/en/work-with-us/industries/mining-resources/Mining` (sidan gick inte att hämta, så bara det som syns på bilden återges).
+
+*(förklaring)* En voxel är en volympunkt, den tredimensionella motsvarigheten till en pixel. 4D brukar avse tre rumsdimensioner och tid.
+
+## Bild 2: agenda, ”Två timmar från inventering till handlingsplan”
+
+[Visa bild 2](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_02.jpg)
+
+| Tid | Block | Innehåll |
+|---|---|---|
+| 10.00–10.25 | 1. Från verktygslista till dataflöden | Varför AI-initiativ stannar av på grund av rörig data. Dataspårbarhet (data lineage) och affärsmässigt dataägarskap. |
+| 10.25–10.55 | 2. Vad är ”bra” data för AI? | Strukturerad och ostrukturerad data, behörighetsstyrning vid RAG, bedömning av datakvalitet med SS-EN ISO/IEC 5259. |
+| 10.55–11.10 | Paus | |
+| 11.10–11.35 | 3. Styrning, integritet och regelefterlevnad | Skugg-AI, informationssäkerhet (ISO 27001/27701), ledningssystem för AI (SS-ISO/IEC 42001), riskklasser i EU:s AI-förordning. |
+| 11.35–12.00 | 4. Workshop: stresstesta er AI-inventering | Välj 2–3 användningsfall ur den egna inventeringen och poängsätt dem efter kvalitet, risk och ägarskap. |
+
+*(förklaring)* **RAG** (retrieval-augmented generation) innebär att AI-systemet först hämtar relevant material, till exempel interna dokument, och bygger svaret på det. Behörighetsstyrningen avgör vem som får få svar byggda på vilka dokument. **Skugg-AI** är AI-användning i arbetet som organisationen inte har godkänt eller inte känner till. **ISO** och **IEC** är internationella standardiseringsorganisationer, och **SS** respektive **SS-EN** visar att en standard är fastställd som svensk respektive europeisk och svensk standard. EU:s AI-förordning och dess riskklasser behandlas i [analysen av AI Act](../litteratur/ai_act_2024_analys.md).
+
+## Bild 3: block 1, ”Sluta inventera verktyg – börja kartlägga dataflöden”
+
+[Visa bild 3](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_03.jpg)
+
+Bilden kallar det ett perspektivskifte: utgå från datans väg genom verksamheten i stället för från listan över verktyg.
+
+1. **Data in (indata och källor).** Vilken data matar systemet, exakt? Skilj på strukturerade databaser (ERP/CRM) och ostrukturerade filer (PDF, SharePoint, e-post, mötesanteckningar).
+2. **Data ut (resultat och påverkan).** Var hamnar resultatet? Används det som internt utkast som en människa granskar, eller styr det beslut som påverkar kunder och anställda?
+3. **Dataspårbarhet (data lineage).** Om AI:n ger en felaktig rekommendation i morgon: går det att spåra exakt vilket dokument, kalkylblad eller system som lärde den det?
+
+**Varning för leverantörsfällan:** demonstrationer körs på städad exempeldata. I den egna verksamheten avgör interna dokument, silor och behörigheter om AI:n levererar värde eller gissar.
+
+*(förklaring)* **ERP** (enterprise resource planning) är affärssystem för till exempel ekonomi, inköp och lager. **CRM** (customer relationship management) är system för kundrelationer. **SharePoint** är Microsofts plattform för delade dokument och intranät. En **silo** är data som ligger avskild i en del av organisationen och inte delas med andra.
+
+## Kärnan hittills
+
+Det avgörande för om AI ger värde är vilken data systemet får, var resultatet används och om ett fel går att spåra tillbaka till källan. Inventeringen bör därför beskriva dataflöden, och workshopen prövar användningsfallen efter kvalitet, risk och ägarskap.
+
+## Frågor att ta med till vindkraftskalkylerna
+
+Bildens tre frågor, ställda till caset i delprov 1 och 2 (förslag för eget arbete, inget svar är givet):
+
+- **Data in:** vilka värden i kalkylerna kommer från vilken källa, och vilka är antaganden?
+- **Data ut:** är resultatet ett diskussionsunderlag, eller påverkar det beslut för till exempel närboende, markägare eller kommuner?
+- **Spårbarhet:** går ett felaktigt resultat att följa tillbaka till ett visst indatavärde, en viss formel eller en viss källa?
+
+---
+
+[↩ Till kursens README](../../README.md)
