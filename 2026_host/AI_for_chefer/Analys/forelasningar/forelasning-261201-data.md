@@ -2,7 +2,9 @@
 
 **Kurs:** AI101A, AI för chefer och ledare (HKR) · **Tid:** kl. 10–12, Zoom · **Seminariets sidfot:** ”AI & Data för chefer och ledare | Seminarium & Workshop”
 
-**Underlag:** tre föreläsningsbilder, sparade under föreläsningens första 20 minuter. Sammanfattningen återger det som står på bilderna, inte det som sades muntligt. Ordförklaringar märkta *(förklaring)* är tillagda och står inte på bilderna.
+**Webbsida:** [Föreläsningar, AI101A](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/Analys/forelasningar/)
+
+**Underlag:** fyra föreläsningsbilder, sparade under föreläsningens första 25 minuter. Sammanfattningen återger det som står på bilderna, inte det som sades muntligt. Ordförklaringar märkta *(förklaring)* är tillagda och står inte på bilderna.
 
 **Tema enligt [kursschemat](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/kursplan/Schema/SchemaICAL.ics):** Vilken data har du i din organisation? Hur använder du den idag? Hur skulle du vilja använda den?
 
@@ -46,9 +48,36 @@ Bilden kallar det ett perspektivskifte: utgå från datans väg genom verksamhet
 
 *(förklaring)* **ERP** (enterprise resource planning) är affärssystem för till exempel ekonomi, inköp och lager. **CRM** (customer relationship management) är system för kundrelationer. **SharePoint** är Microsofts plattform för delade dokument och intranät. En **silo** är data som ligger avskild i en del av organisationen och inte delas med andra.
 
+## Bild 4: från indata via AI till utdata
+
+[Visa bild 4](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_04.jpg)
+
+Bilden visar flödet **indata → AI → utdata**, med AI som ett kretslopp.
+
+| Del | Innehåll på bilden |
+|---|---|
+| Indata | Strukturerad och ostrukturerad data |
+| AI, kretsloppets övre del | Databas, kunskapsbas, intern eller extern lagring |
+| AI, kretsloppets nedre del | Inferens: deduktion (regler, symbolisk AI), induktion (mönster, maskininlärning, ML) och abduktion |
+| Utdata | Inget förtydligande på bilden |
+
+*(förklaring)* **Inferens** betyder att dra slutsatser. **Deduktion** går från regler till en slutsats som följer av dem. **Induktion** går från många exempel till ett allmänt mönster, som kan visa sig vara fel. **Abduktion** går från en iakttagelse till den mest rimliga förklaringen. **Symbolisk AI** bygger på uttryckligt formulerade regler och begrepp, medan **maskininlärning** lär sig mönster ur data.
+
+### Deduktion och induktion i praktiken *(förklaring)*
+
+| | Deduktion | Induktion |
+|---|---|---|
+| Riktning | Från regel till enskilt fall | Från många enskilda fall till ett mönster |
+| Vem formulerar kunskapen? | En människa skriver regeln | Modellen lär sig mönstret ur data |
+| Exempel i en vindkraftskalkyl | Intäkt = elproduktion × elpris: med givna värden följer resultatet | En modell uppskattar kommande elproduktion ur många års mätdata om vind och produktion |
+| Hur säkert? | Lika säkert som regeln och indata | Sannolikt, och kan slå fel i lägen som liknar träningsdata dåligt |
+| Spåra ett fel | Gå tillbaka till regeln och indatavärdet | Svårare, eftersom mönstret bygger på många dataposter samtidigt |
+
+Generativ AI bygger på maskininlärning och hör därför till den induktiva sidan. Ett svar kan se ut som ett logiskt steg-för-steg-resonemang utan att vara garanterat riktigt. System kan kombinera sidorna, till exempel när en språkmodell anropar en kalkyl med fasta formler.
+
 ## Kärnan hittills
 
-Det avgörande för om AI ger värde är vilken data systemet får, var resultatet används och om ett fel går att spåra tillbaka till källan. Inventeringen bör därför beskriva dataflöden, och workshopen prövar användningsfallen efter kvalitet, risk och ägarskap.
+Det avgörande för om AI ger värde är vilken data systemet får, var resultatet används och om ett fel går att spåra tillbaka till källan. Inventeringen bör därför beskriva dataflöden, och workshopen prövar användningsfallen efter kvalitet, risk och ägarskap. Bild 4 visar att det mellan indata och utdata finns både en lagringsdel och olika sätt att dra slutsatser.
 
 ## Frågor att ta med till vindkraftskalkylerna
 
