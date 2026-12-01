@@ -4,35 +4,13 @@
 
 **Webbsida:** [Föreläsningar, AI101A](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/Analys/forelasningar/)
 
-**Underlag:** sex föreläsningsbilder från block 1 och början av block 2. Sammanfattningen återger det som står på bilderna, inte det som sades muntligt. Ordförklaringar märkta *(förklaring)* är tillagda och står inte på bilderna.
+**Underlag:** 23 bilder från föreläsningen, numrerade 1–24 (nummer 16 var en dubblett). Det som rör hanteringen av generativ AI återges utförligt, övriga bilder i en rad var. Sammanfattningen återger det som står på bilderna, inte det som sades muntligt. Ordförklaringar märkta *(förklaring)*, och citatblock som börjar med ”Tillagt” eller ”Jämfört med”, är tillagda och står inte på bilderna.
 
 **Tema enligt [kursschemat](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/kursplan/Schema/SchemaICAL.ics):** Vilken data har du i din organisation? Hur använder du den idag? Hur skulle du vilja använda den?
 
-## Bild 1: Sennerstens datalandskap och innovation i det (2013–2021)
+## Kärnan hittills
 
-[Visa bild 1](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_01.jpg)
-
-- Rubriken kopplar föreläsarens datalandskap och innovationsarbete till perioden 2013–2021.
-- Bilden visar en webbsida från CSIRO, på sidan beskriven som Australiens nationella forskningsmyndighet, om **VoxelNET**, en ”4D data integration platform” inom gruvdrift.
-- Enligt sidan skapar VoxelNET virtuella, datarika avbildningar av verkliga processer och platser och kör simuleringar på dem. Insikterna ska kunna förbättra gruvdriften, bland annat processernas effektivitet.
-- Illustrationerna visar drönare över ett dagbrott och i en gruvmiljö som delvis återges som kuber, samt en jordglob indelad i rutor.
-- Sidans adress på bilden: `https://www.csiro.au/en/work-with-us/industries/mining-resources/Mining` (sidan gick inte att hämta, så bara det som syns på bilden återges).
-
-*(förklaring)* En voxel är en volympunkt, den tredimensionella motsvarigheten till en pixel. 4D brukar avse tre rumsdimensioner och tid.
-
-## Bild 2: agenda, ”Två timmar från inventering till handlingsplan”
-
-[Visa bild 2](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_02.jpg)
-
-| Tid | Block | Innehåll |
-|---|---|---|
-| 10.00–10.25 | 1. Från verktygslista till dataflöden | Varför AI-initiativ stannar av på grund av rörig data. Dataspårbarhet (data lineage) och affärsmässigt dataägarskap. |
-| 10.25–10.55 | 2. Vad är ”bra” data för AI? | Strukturerad och ostrukturerad data, behörighetsstyrning vid RAG, bedömning av datakvalitet med SS-EN ISO/IEC 5259. |
-| 10.55–11.10 | Paus | |
-| 11.10–11.35 | 3. Styrning, integritet och regelefterlevnad | Skugg-AI, informationssäkerhet (ISO 27001/27701), ledningssystem för AI (SS-ISO/IEC 42001), riskklasser i EU:s AI-förordning. |
-| 11.35–12.00 | 4. Workshop: stresstesta er AI-inventering | Välj 2–3 användningsfall ur den egna inventeringen och poängsätt dem efter kvalitet, risk och ägarskap. |
-
-*(förklaring)* **RAG** (retrieval-augmented generation) innebär att AI-systemet först hämtar relevant material, till exempel interna dokument, och bygger svaret på det. Behörighetsstyrningen avgör vem som får få svar byggda på vilka dokument. **Skugg-AI** är AI-användning i arbetet som organisationen inte har godkänt eller inte känner till. **ISO** och **IEC** är internationella standardiseringsorganisationer, och **SS** respektive **SS-EN** visar att en standard är fastställd som svensk respektive europeisk och svensk standard. EU:s AI-förordning och dess riskklasser behandlas i [analysen av AI Act](../litteratur/ai_act_2024_analys.md).
+Det avgörande för om AI ger värde är vilken data systemet får, var resultatet används och om ett fel går att spåra tillbaka till källan. Inventeringen bör därför beskriva dataflöden, och workshopen prövar användningsfallen efter kvalitet, risk och ägarskap. Bild 4 visar att det mellan indata och utdata finns både en lagringsdel och olika sätt att dra slutsatser. Vad som är bra data beror på typen av AI, och bild 6 lyfter aktualitet, enhetlighet och fullständighet. Varje datakälla behöver också en ansvarig i verksamheten, och det behöver vara bestämt när en människa ska granska (bild 23).
 
 ## Bild 3: block 1, ”Sluta inventera verktyg – börja kartlägga dataflöden”
 
@@ -102,9 +80,62 @@ Generativ AI bygger på maskininlärning och hör därför till den induktiva si
 
 *(förklaring)* **Metadata** är uppgifter om datan, till exempel datum, ursprung och enhet.
 
-## Kärnan hittills
+## Bild 7: dataisolering och informationsklassning
 
-Det avgörande för om AI ger värde är vilken data systemet får, var resultatet används och om ett fel går att spåra tillbaka till källan. Inventeringen bör därför beskriva dataflöden, och workshopen prövar användningsfallen efter kvalitet, risk och ägarskap. Bild 4 visar att det mellan indata och utdata finns både en lagringsdel och olika sätt att dra slutsatser. Vad som är bra data beror på typen av AI, och bild 6 lyfter aktualitet, enhetlighet och fullständighet.
+[Visa bild 7](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_07.jpg)
+
+Block 3, om säkerhet, GDPR och skugg-AI. På bilden står också ”Egen erfarenhet över tid”, med pilar mot de tre nivåerna.
+
+**Tre nivåer av data, enligt bild 7**
+
+| Nivå | Data och exempel | Risk och krav |
+|---|---|---|
+| 1. Öppen eller publik | Sammanfattning av publika marknadsrapporter, lagtext och öppna webbsidor | Låg risk |
+| 2. Intern och konfidentiell affärsdata | Styrelsematerial, prismodeller, offerter och källkod | Medel till hög risk. I publika gratisverktyg är det skugg-AI |
+| 3. Personuppgifter och högriskbeslut | Rekrytering, prestation, hälsa eller kreditbedömning | Hög risk. Kräver strikt lagstöd och behörighetskontroll |
+
+**Dataläckage eller dataisolering** (bilden hänvisar till ISO 27001/27701): i gratis konsumentkonton kan inmatad data användas för att träna publika modeller. I godkända företagsmiljöer (enterprise tenants) stannar datan inom organisationens säkerhetsgräns och behörigheter.
+
+> Tillagt, står inte på bilden: vad som gäller för träning, lagring och åtkomst beror på avtal och inställningar för just den tjänsten och kontotypen, även för betalda konton. Bildens nivåer klassar data. AI Act klassar framför allt hur ett AI-system ska användas, så personuppgifter gör inte ensamma ett system till högrisk.
+
+*(förklaring)* **GDPR:** EU:s dataskyddsförordning. **enterprise tenants:** Organisationens egen avgränsade del av en molntjänst.
+
+## Bild 23: IT äger tekniken, verksamheten ansvarar för datan
+
+[Visa bild 23](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_23.jpg)
+
+Rubriken säger att IT äger infrastrukturen och verksamheten datans sanning. På bilden står också ”Identifiera ansvar”.
+
+- **Affärsmässig dataägare:** varje rad i AI-inventeringen behöver en namngiven ansvarig i verksamheten, inte på IT, som ser till att rutiner, policydokument och produktdata hålls aktuella.
+- **Mänsklig kontroll (human-in-the-loop):** bestäm var granskning och signering är obligatorisk innan AI-genererat material skickas externt eller påverkar en enskild person.
+- **Förvaltning:** enligt bilden blir en AI-inventering inaktuell på tre månader. Koppla den till uppföljning varje kvartal i ledningsgruppen, enligt principerna i SS-ISO/IEC 42001.
+- **Standarder ersätter inte chefens omdöme:** det krävs en utpekad ägare i verksamheten för varje datakälla.
+
+> Reflektion i kurschatten från en deltagare, JM: ”tydliga roller och ansvar” är väldigt problematiskt när verksamheter blir komplexa, och med AI blir det lätt komplext.
+
+*(förklaring)* **human-in-the-loop:** En människa ingår i flödet och kontrollerar eller godkänner.
+
+## Övriga bilder i korthet
+
+- [Bild 1](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_01.jpg): Föreläsarens datalandskap och innovation 2013–2021, med VoxelNET (dataintegration inom gruvdrift) hos CSIRO som exempel.
+- [Bild 2](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_02.jpg): Agendan: dataflöden, bra data för AI, styrning och regler samt en workshop där 2–3 användningsfall poängsätts efter kvalitet, risk och ägarskap.
+- [Bild 8](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_08.jpg): Strukturerad data har ett fast format, ofta rader och kolumner, till exempel budget och utfall.
+- [Bild 9](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_09.jpg): Ostrukturerad data är fri text, bilder, ljud eller video, till exempel mötesanteckningar och kundmejl.
+- [Bild 10](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_10.jpg): Data kan klassas efter struktur, innehåll, mätnivå, källa, tid och känslighet.
+- [Bild 11](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_11.jpg): Skalsvar kan visa hur många som upplever något och fritext vad de beskriver som orsaker. AI:s mönster behöver granskas av människor.
+- [Bild 12](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_12.jpg): Datatyper som tal, text, datum, listor och null (värde saknas).
+- [Bild 13](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_13.jpg): Databastyper för olika behov, från relationsdatabaser till datalager och datasjöar.
+- [Bild 14](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_14.jpg): En kunskapsbas beskriver även betydelse, samband och ibland regler. Exemplet med en obetald faktura är deduktion.
+- [Bild 15](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_15.jpg): Standarder som stöd i AI-inventeringen: 5259, 42001, AI Act artikel 10, standarder om bias samt 27001 och 27701. Bilden säger ”felfri” om data, men artikel 10.3 i 2024 års text säger ”så långt som möjligt fria från fel”.
+- [Bild 17](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_17.jpg): SIS sida om SS-EN ISO/IEC 5259-1:2025, del 1 om datakvalitet. Bokmärkesfältet är övertäckt.
+- [Bild 18](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_18.jpg): SIS förklarar vad en standard är: bland annat får köpare och leverantörer ett gemensamt språk.
+- [Bild 19](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_19.jpg): Råd till chefer om att kräva att projekt och leverantörer följer 5259 och 42001. Beteckningen SS-EN visar inte ensam det rättsliga stöd mot AI Act som artikel 40 ger harmoniserade standarder.
+- [Bild 20](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_20.jpg): ISO:s startsida. Bokmärkesfältet är övertäckt.
+- [Bild 21](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_21.jpg): ISO:s främsta AI-standarder. ISO/IEC 22989 om begrepp visades utan kostnad. Bokmärkesfältet är övertäckt.
+- [Bild 22](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_22.jpg): ISO/IEC 42001 gäller hur organisationen styr och löpande förbättrar sitt AI-arbete.
+- [Bild 24](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_24.jpg): En livscykel för programvarutestning. För mina kalkyler: kör samma tester igen när AI har ändrat en formel eller kod.
+
+Jämförelserna med AI Act bygger på [kursens PDF med 2024 års text](../../litteratur/AI_act_2024_SV_TXT.pdf), utan ändringarna från 2026.
 
 ## Frågor att ta med till vindkraftskalkylerna
 
