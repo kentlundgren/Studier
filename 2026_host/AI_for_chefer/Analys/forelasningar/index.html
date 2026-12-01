@@ -3,6 +3,7 @@
   Föreläsningssammanfattningar, AI101A (HKR).
   Markdown-tvilling: forelasning-261201-data.md (ändras i samma pass).
   UPPDATERING 2026-12-01: ny sida med bild 1–4 från föreläsningen 1 december. Version 1.0.
+  UPPDATERING 2026-12-01: bild 5 (RAG) och bild 6 (datakvalitet, Tabell 3) tillagda. Version 1.1.
 -->
 <html lang="sv">
 <head>
@@ -73,12 +74,12 @@ footer{padding-top:10px;padding-bottom:70px;text-align:center;color:var(--mut);f
 <main>
   <h1>Data för AI i den egna organisationen</h1>
   <p class="meta">Föreläsning 1 december 2026 kl. 10–12 · AI101A, AI för chefer och ledare (Högskolan Kristianstad) · sammanfattat av Kent Lundgren</p>
-  <p class="note">Sammanfattningen bygger på fyra föreläsningsbilder från föreläsningens första 25 minuter. Den återger bildernas innehåll, inte det som sades, och är inte kvalitetssäkrad. Kontrollera mot bilderna innan något återges. Ord med prickad linje har en förklaring som visas när du pekar eller trycker på dem. Förklaringarna står inte på bilderna.</p>
+  <p class="note">Sammanfattningen bygger på sex föreläsningsbilder från block 1 och början av block 2. Den återger bildernas innehåll, inte det som sades, och är inte kvalitetssäkrad. Kontrollera mot bilderna innan något återges. Ord med prickad linje har en förklaring som visas när du pekar eller trycker på dem. Förklaringarna står inte på bilderna.</p>
   <p>Tema enligt <a href="https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/kursplan/Schema/SchemaICAL.ics">kursschemat</a>: Vilken data har du i din organisation? Hur använder du den idag? Hur skulle du vilja använda den?</p>
 
   <section>
     <h2 id="karnan">Kärnan hittills<a class="anchor" href="#karnan" aria-label="Länk till avsnittet">#</a></h2>
-    <p>Det avgörande för om AI ger värde är vilken data systemet får, var resultatet används och om ett fel går att spåra tillbaka till källan. Inventeringen bör därför beskriva dataflöden, och workshopen prövar användningsfallen efter kvalitet, risk och ägarskap. Mellan indata och utdata finns både en lagringsdel och olika sätt att dra slutsatser (<a href="#Diagram1">Diagram 1</a>).</p>
+    <p>Det avgörande för om AI ger värde är vilken data systemet får, var resultatet används och om ett fel går att spåra tillbaka till källan. Inventeringen bör därför beskriva dataflöden, och workshopen prövar användningsfallen efter kvalitet, risk och ägarskap. Mellan indata och utdata finns både en lagringsdel och olika sätt att dra slutsatser (<a href="#Diagram1">Diagram 1</a>). Vad som är bra data beror på typen av AI (<a href="#Tabell3">Tabell 3</a>), och bild 6 lyfter aktualitet, enhetlighet och fullständighet.</p>
   </section>
 
   <section>
@@ -154,6 +155,34 @@ footer{padding-top:10px;padding-bottom:70px;text-align:center;color:var(--mut);f
   </section>
 
   <section>
+    <h2 id="rag">Bild 5: vad är RAG?<a class="anchor" href="#rag" aria-label="Länk till avsnittet">#</a></h2>
+    <p><strong>RAG</strong> (retrieval-augmented generation, på bilden ”hämtningsförstärkt generering”) är en AI-arkitektur där stora språkmodeller (<button type="button" class="term" data-tip="Large language model, stor språkmodell.">LLM</button>) hämtar relevant information från externa källor innan de formulerar ett svar. I stället för att bara förlita sig på det modellen tränats på används aktuella dokument, databaser eller kunskapsbaser som underlag.</p>
+    <p>Bilden har också orden ”Trasa” och ”Sveper rent!” (troligen en anspelning på att <em>rag</em> betyder trasa på engelska) samt två cirklar, ”Local” inuti ”Global”, med texten ”Zoom in/zoom out”.</p>
+    <p class="src"><a href="https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_05.jpg">Visa bild 5</a></p>
+  </section>
+
+  <section>
+    <h2 id="bra-data">Bild 6: vad är ”bra” data?<a class="anchor" href="#bra-data" aria-label="Länk till avsnittet">#</a></h2>
+    <div class="table-wrap">
+      <table>
+        <caption id="Tabell3">Tabell 3. Krav på data för två typer av AI, enligt bild 6</caption>
+        <thead><tr><th>Typ av AI</th><th>Krav på data</th></tr></thead>
+        <tbody>
+          <tr><th>Traditionell prediktiv AI och maskininlärning</th><td>Stora volymer historisk, strukturerad tabelldata, till exempel för prognoser och kundbortfall. Känslig för luckor och avvikande mätvärden.</td></tr>
+          <tr><th>Generativ AI och RAG (”sökbaserad generering”)</th><td>Fungerar på mindre mängder text och dokument, förutsatt att gamla dubbletter är rensade och att läsbehörigheterna är rätt satta.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Tre snabba kvalitetsmått för chefer, enligt bilden från standarderna SS-EN ISO/IEC 5259 och <button type="button" class="term" data-tip="Standard som bilden anger, tillsammans med 5259, som källa till de tre kvalitetsmåtten.">ISO 25012</button>:</p>
+    <ol>
+      <li><strong>Aktualitet (currentness).</strong> Är datan uppdaterad? Kopplas en AI-assistent till SharePoint, hittar den då tre motstridiga versioner av samma policy från 2019, 2022 och 2026?</li>
+      <li><strong>Enhetlighet (consistency).</strong> Definierar sälj, ekonomi och produktion samma begrepp likadant i sina system, till exempel ”aktiv kund” eller ”bruttomarginal”? Bilden framhäver ordet ”Definitioner”.</li>
+      <li><strong>Fullständighet (completeness).</strong> Saknas avgörande fält, fritextkommentarer eller <button type="button" class="term" data-tip="Uppgifter om datan, till exempel datum, ursprung och enhet.">metadata</button>, så att AI:n måste gissa sammanhanget?</li>
+    </ol>
+    <p class="src"><a href="https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_06.jpg">Visa bild 6</a></p>
+  </section>
+
+  <section>
     <h2 id="mina-fragor">Frågor att ta med till mina vindkraftskalkyler<a class="anchor" href="#mina-fragor" aria-label="Länk till avsnittet">#</a></h2>
     <p>Frågorna från bild 3, ställda till mitt kurscase. De är öppna.</p>
     <ul>
@@ -164,7 +193,7 @@ footer{padding-top:10px;padding-bottom:70px;text-align:center;color:var(--mut);f
   </section>
 </main>
 
-<footer><p>Version 1.0 · 2026-12-01 · Kent Lundgren</p></footer>
+<footer><p>Version 1.1 · 2026-12-01 · Kent Lundgren</p></footer>
 
 <a class="corner corner-left" href="https://github.com/kentlundgren/Studier/tree/main/2026_host/AI_for_chefer/Analys/forelasningar" target="_blank" rel="noopener">{ } GitHub</a>
 <button type="button" class="corner corner-right" id="techBtn" aria-label="Tekniköversikt">&lt;/&gt; teknik</button>

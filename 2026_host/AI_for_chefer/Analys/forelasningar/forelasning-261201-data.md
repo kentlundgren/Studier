@@ -4,7 +4,7 @@
 
 **Webbsida:** [Föreläsningar, AI101A](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/Analys/forelasningar/)
 
-**Underlag:** fyra föreläsningsbilder, sparade under föreläsningens första 25 minuter. Sammanfattningen återger det som står på bilderna, inte det som sades muntligt. Ordförklaringar märkta *(förklaring)* är tillagda och står inte på bilderna.
+**Underlag:** sex föreläsningsbilder från block 1 och början av block 2. Sammanfattningen återger det som står på bilderna, inte det som sades muntligt. Ordförklaringar märkta *(förklaring)* är tillagda och står inte på bilderna.
 
 **Tema enligt [kursschemat](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/kursplan/Schema/SchemaICAL.ics):** Vilken data har du i din organisation? Hur använder du den idag? Hur skulle du vilja använda den?
 
@@ -75,9 +75,36 @@ Bilden visar flödet **indata → AI → utdata**, med AI som ett kretslopp.
 
 Generativ AI bygger på maskininlärning och hör därför till den induktiva sidan. Ett svar kan se ut som ett logiskt steg-för-steg-resonemang utan att vara garanterat riktigt. System kan kombinera sidorna, till exempel när en språkmodell anropar en kalkyl med fasta formler.
 
+## Bild 5: vad är RAG?
+
+[Visa bild 5](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_05.jpg)
+
+- **RAG** (retrieval-augmented generation, på bilden ”hämtningsförstärkt generering”) är en AI-arkitektur där stora språkmodeller (LLM) hämtar relevant information från externa källor innan de formulerar ett svar.
+- I stället för att bara förlita sig på det modellen tränats på används aktuella dokument, databaser eller kunskapsbaser som underlag.
+- Bilden har orden ”Trasa” och ”Sveper rent!” samt två cirklar, ”Local” inuti ”Global”, med texten ”Zoom in/zoom out”.
+
+*(förklaring)* ”Trasa” anspelar troligen på att *rag* betyder trasa på engelska.
+
+## Bild 6: block 2, vad är ”bra” data? Bedömning med SS-EN ISO/IEC 5259
+
+[Visa bild 6](../../Bilder/261201/F%C3%B6rel%C3%A4sning_261201_bild_06.jpg)
+
+| Typ av AI | Krav på data enligt bilden |
+|---|---|
+| Traditionell prediktiv AI och maskininlärning | Stora volymer historisk, strukturerad tabelldata, till exempel för prognoser och kundbortfall. Känslig för luckor och avvikande mätvärden. |
+| Generativ AI och RAG (”sökbaserad generering”) | Fungerar på mindre mängder text och dokument, förutsatt att gamla dubbletter är rensade och att läsbehörigheterna är rätt satta. |
+
+**Tre snabba kvalitetsmått för chefer** (enligt bilden från SS-EN ISO/IEC 5259 och ISO 25012):
+
+1. **Aktualitet (currentness).** Är datan uppdaterad? Kopplas en AI-assistent till SharePoint, hittar den då tre motstridiga versioner av samma policy från 2019, 2022 och 2026?
+2. **Enhetlighet (consistency).** Definierar sälj, ekonomi och produktion samma begrepp likadant i sina system, till exempel ”aktiv kund” eller ”bruttomarginal”? Bilden framhäver ordet ”Definitioner”.
+3. **Fullständighet (completeness).** Saknas avgörande fält, fritextkommentarer eller metadata, så att AI:n måste gissa sammanhanget?
+
+*(förklaring)* **Metadata** är uppgifter om datan, till exempel datum, ursprung och enhet.
+
 ## Kärnan hittills
 
-Det avgörande för om AI ger värde är vilken data systemet får, var resultatet används och om ett fel går att spåra tillbaka till källan. Inventeringen bör därför beskriva dataflöden, och workshopen prövar användningsfallen efter kvalitet, risk och ägarskap. Bild 4 visar att det mellan indata och utdata finns både en lagringsdel och olika sätt att dra slutsatser.
+Det avgörande för om AI ger värde är vilken data systemet får, var resultatet används och om ett fel går att spåra tillbaka till källan. Inventeringen bör därför beskriva dataflöden, och workshopen prövar användningsfallen efter kvalitet, risk och ägarskap. Bild 4 visar att det mellan indata och utdata finns både en lagringsdel och olika sätt att dra slutsatser. Vad som är bra data beror på typen av AI, och bild 6 lyfter aktualitet, enhetlighet och fullständighet.
 
 ## Frågor att ta med till vindkraftskalkylerna
 
