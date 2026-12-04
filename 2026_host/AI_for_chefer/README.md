@@ -79,6 +79,7 @@ Slutdokumentet byggs i Word från kursledningens mall. Kursens uppgiftsinstrukti
   - [Floridi och frågan om AI-medvetande](Analys/litteratur/floridi_ai_medvetande.md) – vidareutveckling och källkritisk granskning av svaret från Floridi Agent.
   - [Bifogat svar från Floridi Agent](litteratur/More/Hur_vet_man_om_AI_generativ_A_response.md).
 - `delprov1-vindkraftskalkyler/` – arbete med analys av ett AI-tillämpningsområde.
+  - [Bildspel: AI-inventering i sju steg](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov1-vindkraftskalkyler/bildspel/)
   - [Aktuellt arbetsutkast 5a: analys av ett AI-tillämpningsområde](Analys/delprov1-vindkraftskalkyler/utkast-5a.md) – den sammanhållna rapportversionen som utvecklas vidare enligt PRD:n och arbetsguiden.
 - `delprov2-handlingsplan/` – arbete med handlingsplan för Skånes vindkraftsakademi.
 

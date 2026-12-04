@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<!-- Bildspel: AI-inventering i sju steg (AI101A, delprov 1).
+     UPPDATERING 2026-12-04: första versionen, byggd på utkast 5a. Version 1.0. -->
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI-inventering i sju steg</title>
+<style>
+:root{--bg:#eef3f6;--card:#fff;--ink:#14222e;--mut:#556675;--line:#d3dde4;--gen:#1d5f99;--mine:#217a4b;--next:#6b3fa0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 system-ui,"Segoe UI",sans-serif;padding:10px 14px 76px}
+a{color:var(--gen)}
+.crumbs ol{list-style:none;display:flex;flex-wrap:wrap;gap:0;margin:0;padding:0;font-size:13px}
+.crumbs li+li::before{content:"›";margin:0 7px;color:var(--mut)}
+header,main,.controls{max-width:980px;margin:0 auto}
+h1{font-size:20px;margin:10px 0 6px}
+.steps ol{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px;padding:0;font-size:13px}
+.steps a{display:block;padding:4px 9px;border:1px solid var(--line);border-radius:20px;text-decoration:none;background:var(--card)}
+.steps a.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.slide{--c:var(--gen);background:var(--card);border-radius:14px;border-top:10px solid var(--c);padding:clamp(18px,5vw,52px);margin-bottom:16px;box-shadow:0 4px 18px rgba(20,34,46,.09)}
+.slide.mine{--c:var(--mine)}.slide.next{--c:var(--next)}
+.js .slide{display:none;min-height:430px}.js .slide.on{display:block}
+.js.all .slide{display:block;min-height:0}
+.eyebrow{margin:0;color:var(--c);font-weight:700;font-size:14px}
+h2{font-size:clamp(26px,4.4vw,42px);line-height:1.15;margin:8px 0}
+.anchor{opacity:0;margin-left:8px;text-decoration:none;font-size:.6em}h2:hover .anchor,.anchor:focus{opacity:.7}
+.lead{font-size:clamp(18px,2.4vw,23px);color:var(--mut);margin:0 0 18px}
+li{margin:7px 0}li::marker{color:var(--c)}
+.badge{display:inline-block;margin-left:8px;padding:1px 9px;border-radius:20px;font-size:12px;border:1px solid currentColor}
+.badge.klart{color:#217a4b}.badge.pa{color:#1d5f99}.badge.kvar{color:#a8481c}
+.note{border-left:4px solid var(--c);padding-left:12px;font-weight:600}
+.controls{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{font:inherit;font-size:15px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button:disabled{opacity:.4;cursor:default}
+#nr{min-width:70px;text-align:center;font-size:14px;color:var(--mut)}
+footer{position:fixed;left:0;right:0;bottom:18px;text-align:center;font-size:12px;color:var(--mut);pointer-events:none}
+.corner{position:fixed;bottom:12px;font:13px/1 ui-monospace,Consolas,monospace;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 10px;opacity:.6;color:var(--ink);text-decoration:none;z-index:5}
+.corner:hover,.corner:focus-visible{opacity:1}.corner-left{left:12px}.corner-right{right:12px}
+.modal-overlay{position:fixed;inset:0;background:rgba(10,15,30,.55);display:none;align-items:center;justify-content:center;padding:16px;z-index:40}
+.modal-overlay.show{display:flex}
+.modal{position:relative;background:var(--card);border-radius:12px;max-width:630px;max-height:85vh;overflow:auto;padding:22px;font-size:15px}
+.modal-close{position:absolute;top:8px;right:10px;border:0;font-size:22px}
+.tech-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.tech-card{border:1px solid var(--line);border-radius:8px;padding:0 12px}
+@media(max-width:600px){footer{position:static;margin-top:14px}body{padding-bottom:60px;font-size:16px}}
+@media print{.corner,.controls,.steps,footer{display:none}.js .slide{display:block;break-inside:avoid;min-height:0}}
+</style>
+</head>
+<body>
+<header>
+<nav class="crumbs" aria-label="Brödsmulor"><ol>
+<li><a href="https://kentlundgren.github.io/Studier/">Studier</a></li>
+<li><a href="https://github.com/kentlundgren/Studier/tree/main/2026_host/AI_for_chefer">AI för chefer och ledare</a></li>
+<li><a href="https://github.com/kentlundgren/Studier/tree/main/2026_host/AI_for_chefer/delprov1-vindkraftskalkyler">Delprov 1</a></li>
+<li aria-current="page">Bildspel</li></ol></nav>
+<h1>AI-inventering i sju steg: så kan man göra, så har jag gjort</h1>
+<nav class="steps" aria-label="De sju stegen"><ol><li><a href="#bild-1">1. Verksamhet</a></li><li><a href="#bild-3">2. Kartläggning</a></li><li><a href="#bild-5">3. Nytta</a></li><li><a href="#bild-7">4. Risk och etik</a></li><li><a href="#bild-9">5. Styrning</a></li><li><a href="#bild-11">6. Plan</a></li><li><a href="#bild-13">7. Reflektion</a></li><li><a href="#bild-15">Framåt</a></li></ol></nav>
+</header>
+<main>
+<section class="slide gen" id="bild-1" data-steg="0" data-title="Var börjar vi?">
+<p class="eyebrow">1. Verksamhet · Så kan man göra </p>
+<h2>Var börjar vi?<a class="anchor" href="#bild-1" aria-label="Länk till bilden">#</a></h2>
+<p class="lead">Vilken process, vems problem, och var går gränsen?</p>
+<ul><li>Välj en avgränsad del av verksamheten</li><li>Säg vem som berörs och vem som ansvarar</li><li>Formulera en fråga som inventeringen ska besvara</li><li>Säg också vad du lämnar utanför</li></ul>
+</section>
+<section class="slide mine" id="bild-2" data-steg="0" data-title="En fråga jag faktiskt får">
+<p class="eyebrow">1. Verksamhet · Så har jag gjort <span class="badge pa">På väg</span></p>
+<h2>En fråga jag faktiskt får<a class="anchor" href="#bild-2" aria-label="Länk till bilden">#</a></h2>
+<p class="lead">Skånes vindkraftsakademi, en ideell förening där jag är styrelsesuppleant.</p>
+<ul><li>Processen: att kommunicera vindkraftens ekonomi</li><li>Frågan: hur kan generativ AI bidra till kalkyler som vilken styrelseledamot som helst kan använda och förklara?</li><li>Aktuellt: ny lag om intäktsdelning (2026:1113), ersättning till närboende</li><li>Jag går på djupet i en process i stället för att täcka allt</li></ul>
+</section>
+<section class="slide gen" id="bild-3" data-steg="1" data-title="Vad görs redan?">
+<p class="eyebrow">2. Kartläggning · Så kan man göra </p>
+<h2>Vad görs redan?<a class="anchor" href="#bild-3" aria-label="Länk till bilden">#</a></h2>
+<p class="lead">Vilken AI används, till vad, och vad är bara en idé?</p>
+<ul><li>Lista användningar, även de informella</li><li>Beskriv uppgift, underlag och ansvar för varje</li><li>Skilj det som görs från det som kan göras</li><li>Bedöm hur mogen användningen är</li></ul>
+</section>
+<section class="slide mine" id="bild-4" data-steg="1" data-title="Två användningar">
+<p class="eyebrow">2. Kartläggning · Så har jag gjort <span class="badge pa">På väg</span></p>
+<h2>Två användningar<a class="anchor" href="#bild-4" aria-label="Länk till bilden">#</a></h2>
+<p class="lead">Båda har prövats i eget arbete, och båda har idéer om fortsättning.</p>
+<ul><li><b>Fall 1:</b> bygga och förklara projektörens lönsamhetskalkyl</li><li><b>Fall 2:</b> förklara regler och fem aktörers perspektiv</li><li>Idéer: förklaringar för olika användare, en frågeguide</li><li>Min placering: <i>utforskare</i>, på väg mot <i>utövare</i></li></ul>
+</section>
+<section class="slide gen" id="bild-5" data-steg="2" data-title="Vad är det värt?">
+<p class="eyebrow">3. Nytta · Så kan man göra </p>
+<h2>Vad är det värt?<a class="anchor" href="#bild-5" aria-label="Länk till bilden">#</a></h2>
+<p class="lead">Vem får det bättre, och hur skulle vi märka det?</p>
+<ul><li>Beskriv nyttan för bestämda personer</li><li>Skilj observerad nytta från förväntad</li><li>Väg effekt mot ansträngning</li><li>Samla i en tabell: användning, syfte, data, ansvar, risk</li></ul>
+</section>
+<section class="slide mine" id="bild-6" data-steg="2" data-title="Fler antaganden blir synliga">
+<p class="eyebrow">3. Nytta · Så har jag gjort <span class="badge pa">På väg</span></p>
+<h2>Fler antaganden blir synliga<a class="anchor" href="#bild-6" aria-label="Länk till bilden">#</a></h2>
+<p class="lead">Nyttan ligger främst i bättre förståelse och nya tjänster.</p>
+<ul><li><b>Ja:</b> kalkylutveckling och regelanalys</li><li><b>Kanske, i etapper:</b> AI-förklaringar och frågeguide</li><li><b>Nej, tills vidare:</b> automatiserad tjänst</li><li>Prövning: kan läsaren skilja ett förslag från ett besked?</li></ul>
+</section>
+<section class="slide gen" id="bild-7" data-steg="3" data-title="Vad kan gå fel?">
+<p class="eyebrow">4. Risk och etik · Så kan man göra </p>
+<h2>Vad kan gå fel?<a class="anchor" href="#bild-7" aria-label="Länk till bilden">#</a></h2>
+<p class="lead">För vem, hur allvarligt, och vem säger stopp?</p>
+<ul><li>Beskriv risker för människor och verksamhet</li><li>Pröva reglerna: AI-förordningen och dataskydd</li><li>Resonera om etiken, inte bara juridiken</li><li>Bestäm var en människa kontrollerar och när AI stoppas</li></ul>
+</section>
+<section class="slide mine" id="bild-8" data-steg="3" data-title="Siffrorna får inte hittas på">
+<p class="eyebrow">4. Risk och etik · Så har jag gjort <span class="badge pa">På väg</span></p>
+<h2>Siffrorna får inte hittas på<a class="anchor" href="#bild-8" aria-label="Länk till bilden">#</a></h2>
+<p class="lead">Min bedömning: kalkylerna är inte högrisk enligt AI-förordningen.</p>
+<ul><li>Beräkningen ligger i en kontrollerbar kalkyl</li><li>Förklaringar granskas av ekonom och jurist före publicering</li><li>AI ska inte avgöra någons rätt till ersättning</li><li>Att utveckla: etiken, och vad som skickas till AI-leverantören</li></ul>
+</section>
+<section class="slide gen" id="bild-9" data-steg="4" data-title="Vem kan och vem styr?">
+<p class="eyebrow">5. Styrning · Så kan man göra </p>
+<h2>Vem kan och vem styr?<a class="anchor" href="#bild-9" aria-label="Länk till bilden">#</a></h2>
+<p class="lead">Vilken kompetens behövs, och vilka regler gäller?</p>
+<ul><li>Kartlägg kompetens hos personer och organisation</li><li>Bestäm vem som beslutar, granskar och ansvarar</li><li>Beskriv rutiner och dokumentation</li><li>Förankra hos dem som berörs</li></ul>
+</section>
+<section class="slide mine" id="bild-10" data-steg="4" data-title="Liten förening, tydliga roller">
+<p class="eyebrow">5. Styrning · Så har jag gjort <span class="badge kvar">Kvar att göra</span></p>
+<h2>Liten förening, tydliga roller<a class="anchor" href="#bild-10" aria-label="Länk till bilden">#</a></h2>
+<p class="lead">Små medel kräver enkla och tydliga åtgärder.</p>
+<ul><li>Granskare behöver känna till vanliga AI-fel</li><li>En AI-agent kan förgranska, en person tar ansvaret</li><li>Erfarenheterna kan bli en enkel AI-policy</li><li>Kvar: beslutsgång, ledningsfråga och dokumentation</li></ul>
+</section>
+<section class="slide gen" id="bild-11" data-steg="5" data-title="Vad gör vi härnäst?">
+<p class="eyebrow">6. Plan · Så kan man göra </p>
+<h2>Vad gör vi härnäst?<a class="anchor" href="#bild-11" aria-label="Länk till bilden">#</a></h2>
+<p class="lead">Vad kommer först, vem gör det, och hur följs det upp?</p>
+<ul><li>Svara på frågan du ställde i början</li><li>Välj få förslag och sätt en ordning</li><li>Ange ansvarig, första steg och uppföljning</li><li>Börja med hög effekt och låg ansträngning</li></ul>
+</section>
+<section class="slide mine" id="bild-12" data-steg="5" data-title="Tre förslag att ta ställning till">
+<p class="eyebrow">6. Plan · Så har jag gjort <span class="badge kvar">Kvar att göra</span></p>
+<h2>Tre förslag att ta ställning till<a class="anchor" href="#bild-12" aria-label="Länk till bilden">#</a></h2>
+<p class="lead">Den fullständiga planen kommer i nästa deluppgift.</p>
+<ul><li>Dokumentera vad AI bidrog med i varje kalkylversion</li><li>Inför en kontrollista för formler, antaganden och källor</li><li>Välj nästa steg efter användarbehov och risk</li><li>Kvar: slutsatsen och mitt val</li></ul>
+</section>
+<section class="slide gen" id="bild-13" data-steg="6" data-title="Vad har jag lärt mig?">
+<p class="eyebrow">7. Reflektion · Så kan man göra </p>
+<h2>Vad har jag lärt mig?<a class="anchor" href="#bild-13" aria-label="Länk till bilden">#</a></h2>
+<p class="lead">Vad betyder det här för mig som leder?</p>
+<ul><li>Utgå från egna erfarenheter</li><li>Säg vad som förvånade eller blev svårare</li><li>Koppla till ditt ledarskap</li><li>Tala om vad du själv vill göra annorlunda</li></ul>
+</section>
+<section class="slide mine" id="bild-14" data-steg="6" data-title="Att använda AI är att arbeta">
+<p class="eyebrow">7. Reflektion · Så har jag gjort <span class="badge pa">På väg</span></p>
+<h2>Att använda AI är att arbeta<a class="anchor" href="#bild-14" aria-label="Länk till bilden">#</a></h2>
+<p class="lead">Mer eget arbete än ordet <i>användare</i> antyder.</p>
+<ul><li>Instruktioner, sammanhang och kontroller kräver underhåll</li><li>I en förening kan ingen beordra: skapa utrymme och trygghet</li><li>Frihet att testa, men granskning före publicering</li><li>Att utveckla: hur jag samarbetar med AI</li></ul>
+</section>
+<section class="slide next" id="bild-15" data-steg="7" data-title="Nästa deluppgift">
+<p class="eyebrow">Framåt · Delprov 2</p>
+<h2>Från inventering till handling<a class="anchor" href="#bild-15" aria-label="Länk till bilden">#</a></h2>
+<p class="lead">Nu vet jag var jag står. Vart vill jag, och vad gör jag först?</p>
+<ul><li>En handlingsplan som bygger vidare på inventeringen</li><li>En fördjupad fråga i en bilaga på 1–2 sidor</li><li>För väl godkänt även en podd skapad från textdokumentet</li><li>Mitt fall: hur kalkylerna kan utvecklas och användas i Skånes vindkraftsakademi</li></ul>
+<p class="note">Vilken process i din verksamhet skulle du börja med?</p>
+</section>
+</main>
+<div class="controls">
+<button type="button" id="prev">‹ Föregående</button><span id="nr" aria-live="polite"></span><button type="button" id="next">Nästa ›</button>
+<button type="button" id="allBtn" aria-pressed="false">Visa alla</button>
+</div>
+<footer>Version 1.0 · 2026-12-04 · Kent Lundgren</footer>
+<a class="corner corner-left" href="https://github.com/kentlundgren/Studier/tree/main/2026_host/AI_for_chefer/delprov1-vindkraftskalkyler/bildspel" target="_blank" rel="noopener">{ } GitHub</a>
+<button type="button" class="corner corner-right" id="techBtn" aria-label="Tekniköversikt">&lt;/&gt; teknik</button>
+<div class="modal-overlay" id="modal"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
+<button type="button" class="modal-close" id="close" aria-label="Stäng">×</button>
+<h2 id="mt" style="font-size:22px">Hur den här sidan är byggd</h2>
+<h3>Tekniken</h3><div class="tech-grid">
+<div class="tech-card"><h3>En enda fil</h3><p>HTML, CSS och JavaScript utan bibliotek. Ingen data skickas från sidan.</p></div>
+<div class="tech-card"><h3>Länk till varje bild</h3><p>Adressen slutar på #bild-1 till #bild-15. Piltangenter och svep bläddrar.</p></div></div>
+<h3>Metoden</h3><div class="tech-grid">
+<div class="tech-card"><h3>Bilder i par</h3><p>Först en allmän beskrivning av steget med egna ord, sedan hur jag har gjort.</p></div>
+<div class="tech-card"><h3>Ett läge, inte ett facit</h3><p>Bygger på mitt arbetsutkast 4 december 2026. Märkningen visar vad som är på väg och vad som är kvar. Kontrollera mot kursens egna instruktioner.</p></div></div>
+</div></div>
+<script>
+(function(){
+var d=document,root=d.documentElement,slides=[].slice.call(d.querySelectorAll('.slide')),links=[].slice.call(d.querySelectorAll('.steps a'));
+var i=0,$=function(x){return d.getElementById(x)};
+root.classList.add('js');
+function show(n){
+  i=Math.max(0,Math.min(slides.length-1,n));
+  slides.forEach(function(s,k){s.classList.toggle('on',k===i)});
+  links.forEach(function(a,k){a.classList.toggle('on',k===+slides[i].dataset.steg)});
+  $('nr').textContent=(i+1)+' / '+slides.length;
+  $('prev').disabled=i===0;$('next').disabled=i===slides.length-1;
+}
+function go(n){show(n);history.replaceState(null,'','#bild-'+(i+1))}
+function fromHash(){var m=location.hash.match(/^#bild-(\d+)$/);show(m?m[1]-1:0)}
+function all(on){root.classList.toggle('all',on);$('allBtn').textContent=on?'En i taget':'Visa alla';$('allBtn').setAttribute('aria-pressed',on)}
+addEventListener('hashchange',function(){all(false);fromHash()});
+$('prev').addEventListener('click',function(){go(i-1)});
+$('next').addEventListener('click',function(){go(i+1)});
+$('allBtn').addEventListener('click',function(){all(!root.classList.contains('all'))});
+addEventListener('keydown',function(e){
+  if(e.key==='Escape'){$('modal').classList.remove('show');return}
+  if(e.altKey||e.ctrlKey||e.metaKey||$('modal').classList.contains('show'))return;
+  if(e.key==='ArrowRight'||e.key==='PageDown')go(i+1);
+  if(e.key==='ArrowLeft'||e.key==='PageUp')go(i-1);
+});
+var x=null,y=null;
+addEventListener('touchstart',function(e){x=e.touches[0].clientX;y=e.touches[0].clientY},{passive:true});
+addEventListener('touchend',function(e){if(x===null||root.classList.contains('all'))return;var dx=e.changedTouches[0].clientX-x,dy=e.changedTouches[0].clientY-y;x=null;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5)go(i+(dx<0?1:-1))},{passive:true});
+$('techBtn').addEventListener('click',function(){$('modal').classList.add('show');$('close').focus()});
+$('close').addEventListener('click',function(){$('modal').classList.remove('show')});
+$('modal').addEventListener('click',function(e){if(e.target===$('modal'))$('modal').classList.remove('show')});
+fromHash();
+})();
+</script>
+</body>
+</html>
