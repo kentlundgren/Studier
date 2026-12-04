@@ -6,7 +6,7 @@
 
 | Fil | Vad den är |
 |---|---|
-| [index.html](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov1-vindkraftskalkyler/bildspel/index.html) | Bildspelet, en fristående sida. Version 1.0 |
+| [index.html](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov1-vindkraftskalkyler/bildspel/index.html) | Bildspelet, en fristående sida. Version 1.2 |
 
 ## Repo
 
