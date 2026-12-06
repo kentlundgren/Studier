@@ -38,6 +38,8 @@ Kursen består av två delprov om **1,5 hp vardera**. Quizpoängen ingår i resp
 
 **Quiz 1 – genomfört första försöket:** 15,3 av 19 poäng = **80,5 % rätt**. Det ligger precis över quizgränsen för VG (80 %); resultatet gäller quizdelen, inte slutbetyget på delprov 1.
 
+**Quiz 2 – första försöket (2026-12-06):** 22,42 av 25 poäng (cirka 89,7 %). Canvas visar att vissa frågor ännu inte har bedömts, så poängen kan ändras. Tre försök återstår, och det högsta resultatet behålls. Quizet stänger 6 december kl. 23.59.
+
 **Quizgränser enligt betygsmatrisen:** under 50 % = U; 50–under 80 % = G; 80–100 % = VG. För Godkänt på hela kursen krävs minst G på båda delproven; för Väl Godkänt krävs VG på båda. Följ alltid den aktuella uppgiftsinformationen i Canvas om detaljer eller bedömningsgränser förtydligas där.
 
 ## Quiz om kurslitteraturen
