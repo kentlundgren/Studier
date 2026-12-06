@@ -22,7 +22,7 @@ I en ideell förening handlar ledarskapet om att ge utrymme att pröva och samti
 
 ## Ämnesord
 
-Generativ AI, ekonomiska kalkyler, beslutsstöd, vindkraft, verksamhetsstyrning, modellrisk. [KENT: ändra om du vill ha andra ord.]
+Generativ AI, ekonomiska kalkyler, beslutsstöd, vindkraft, verksamhetsstyrning, modellrisk. 
 
 ## 1. Förberedelse: Verksamhet och Ansvar
 
@@ -169,7 +169,7 @@ Erfarenheterna från min kalkylutveckling kan ligga till grund för en enkel AI-
 
 ### Ledningsfråga
 
-Om kalkylerna ska ligga på akademins hemsida behöver jag som ledare få tre saker beslutade och förankrade hos verksamhetsledaren och styrelsen. Den första är ansvaret vid fel: vem tar emot en felrapport, vem rättar, och hur meddelas användarna att en kalkyl har ändrats. Den andra är vem som får föreslå och göra ändringar, vem som kontrollerar dem och när en uppdatering är säker nog att publicera. Den tredje gäller inloggning: om användare ska skapa egna konton och spara egna kalkyler måste dataskyddet vara löst innan det byggs (se kapitel 4). Jag följer upp genom versionshistoriken och de felrapporter som kommer in. [KENT: stämmer detta med hur du tänker?]
+Om kalkylerna ska ligga på akademins hemsida behöver jag som ledare få tre saker beslutade och förankrade hos verksamhetsledaren och styrelsen. Den första är ansvaret vid fel: vem tar emot en felrapport, vem rättar, och hur meddelas användarna att en kalkyl har ändrats **(tanke: det är viktigt att datum när sista ändring gjordes, och versionsnummer, framgår tydligt)**. Den andra är vem som får föreslå och göra ändringar, vem som kontrollerar dem och när en uppdatering är säker nog att publicera. Den tredje gäller inloggning: om användare ska skapa egna konton och spara egna kalkyler måste dataskyddet vara löst innan det byggs (se kapitel 4). Jag följer upp genom versionshistoriken och de felrapporter som kommer in. [KENT: stämmer detta med hur du tänker? **Ja , det stämmer med hur jag tänker]**
 
 ### Dokumentation
 
