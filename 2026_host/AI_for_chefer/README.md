@@ -25,6 +25,10 @@ betydelse för verksamhetsutveckling och digital omställning, samt en
 grundläggande förmåga att initiera och värdera AI-baserade lösningar i den
 egna organisationen med hänsyn till teknik, strategi, etik och juridik.
 
+## Kommande föreläsning
+
+**Tisdag 15 december 2026, kl. 10.00–12.00 (Zoom):** AI-verktyg och praktiska tillämpningar, med fokus på generativ AI. Föreläsare: Martin Ågren. Zoom-länken finns i [anslaget i Canvas](https://hkr.instructure.com/courses/9408/announcements/501701) (kräver inloggning) och läggs inte här, eftersom repot är publikt.
+
 ## Examination och kursupplägg
 
 Kursen består av två delprov om **1,5 hp vardera**. Quizpoängen ingår i respektive delprovs 1,5 hp.
