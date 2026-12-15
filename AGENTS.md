@@ -48,3 +48,13 @@ När ett påpekande kommer:
 4. Ta vara på lärdomen även när ingen rättning behövs. En välmenande invändning kan synliggöra ett behov av tydligare källredovisning eller arbetsprocess. Kent avgör vad som ska ändras.
 
 Instruktionerna här styr vårt sätt att hantera granskningar; de aktiverar inte någon granskningsfunktion och är inte en garanti för att varje verktygs specialiserade granskare läser denna fil. Uppgiftsspecifika erfarenheter dokumenteras i respektive PRD.
+
+## Formaterad kod, inte minifierad (bekräftat 2026-12-09)
+
+Kent följer ändringar som diff i Cursor och läser koden.
+
+- Skriv HTML, CSS, JavaScript och JSON formaterat: ett element, stycke eller en tabellrad per rad, med tydliga avsnitt.
+- Gäller även kod som skript genererar: låt skriptet lägga in radbrytningar, och skriv JSON med `indent`.
+- Minifiera bara när Kent ber om det.
+- Kontrollera före leverans att filen inte har orimligt långa rader.
+
