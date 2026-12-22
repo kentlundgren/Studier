@@ -1,3 +1,5 @@
+**Status:** Ögonblicksbild från 2026-12-22. Originalet är Utkast_AI_handlingsplan_G_03.docx, som redigeras i Word. Bygg inte om Word-filen från den här filen.
+
 **Undertitel:** Vad verksamheten väljer att göra, i vilken ordning och under vilka villkor
 
 ## Sammanfattning
