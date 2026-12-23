@@ -1,6 +1,6 @@
 # AI101A – AI för chefer och ledare (HKR)
 
-- **Live:** [https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/) (Vindresan genom AI101A, en tecknad sammanfattning)
+- **Live:** [https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/) (Vindresan genom AI för chefer och ledare, en tecknad sammanfattning)
 
 Kursmaterial, planering och examinationsarbete för kursen **AI101A "AI för
 chefer och ledare"**, 3 hp, avancerad nivå, Högskolan Kristianstad.
@@ -91,7 +91,7 @@ Uppgift 1 skrivs i kursledningens [inventeringsmall](https://github.com/kentlund
 
 | Mapp eller fil | Vad som finns |
 |---|---|
-| [index.html](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/), [index.css](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/index.css), [index.js](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/index.js), [og.png](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/og.png) | Startsidan ”Vindresan genom AI101A” och dess delningsbild |
+| [index.html](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/), [index.css](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/index.css), [index.js](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/index.js), [og.png](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/og.png) | Startsidan ”Vindresan genom AI för chefer och ledare” och dess delningsbild |
 | [personlig-kursplan.md](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/personlig-kursplan.md) | Läsning kopplad till kursens delmoment |
 | [delprov1-vindkraftskalkyler](https://github.com/kentlundgren/Studier/tree/main/2026_host/AI_for_chefer/delprov1-vindkraftskalkyler) | Uppgiften, mallarna och bildspelet för delprov 1 |
 | [Analys/delprov1-vindkraftskalkyler](https://github.com/kentlundgren/Studier/tree/main/2026_host/AI_for_chefer/Analys/delprov1-vindkraftskalkyler) | Utkasten till analysen |
@@ -119,6 +119,7 @@ I litteraturkartan går **📖 Läs vidare →** från en källa till dess analy
 
 ## Länkar
 
+- [Nätkurser](https://synpalarande.wordpress.com/2021/06/17/natkurser/): mina nätbaserade kurser i text och tabell, den här kursen medräknad (bloggen Syn på lärande)
 - [Kursen i Canvas](https://hkr.instructure.com/courses/9408)
 - [Kurssidan hos HKR](https://www.hkr.se/kai101a/)
 - [Välkomstbrev](https://www.hkr.se/kurs/ai101a/valkomstbrev/)

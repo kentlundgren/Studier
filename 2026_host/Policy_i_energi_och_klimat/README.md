@@ -122,6 +122,7 @@ Policy_i_energi_och_klimat/
 
 ## Länkar
 
+- [Nätkurser](https://synpalarande.wordpress.com/2021/06/17/natkurser/): mina nätbaserade kurser i text och tabell, den här kursen medräknad (bloggen Syn på lärande)
 - **Kursrum, Lisam (inloggning, läs [Så loggar du in på kursrummet](#så-loggar-du-in-på-kursrummet) först):** <https://liuonline.sharepoint.com/sites/Lisam_ETE409_2026HT_DY>
 - **Kursupplägg (sidan 0):** <https://liuonline.sharepoint.com/sites/Lisam_ETE409_2026HT_DY/SitePages/0.-Kurs-och-uppgiften-introduktion.aspx>
 - **UPG3-tester (Moodle/Moodular, inloggning):** <https://moodle.integration.it.liu.se/moodular/#/quiz?SPHostUrl=https:%2F%2Fliuonline.sharepoint.com%2Fsites%2FLisam_ETE409_2026HT_DY&HostTitle=Policys%20i%20energi-%20och%20klimatomst%C3%A4llningen%20(ETE409%202026HT%20DY)&CourseMomentCode=ETE409_2026HT_DY&CourseOfferingKey=ETE409_2026HT_DY&View=quiz&lang=sv>
