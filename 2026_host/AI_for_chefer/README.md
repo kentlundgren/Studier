@@ -25,9 +25,18 @@ betydelse för verksamhetsutveckling och digital omställning, samt en
 grundläggande förmåga att initiera och värdera AI-baserade lösningar i den
 egna organisationen med hänsyn till teknik, strategi, etik och juridik.
 
-## Kommande föreläsning
+## Föreläsningar
 
-**Tisdag 15 december 2026, kl. 10.00–12.00 (Zoom):** AI-verktyg och praktiska tillämpningar, med fokus på generativ AI. Föreläsare: Martin Ågren. Zoom-länken finns i [anslaget i Canvas](https://hkr.instructure.com/courses/9408/announcements/501701) (kräver inloggning) och läggs inte här, eftersom repot är publikt.
+Alla träffar är på Zoom kl. 10–12. Datum och teman följer [kursschemat](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/kursplan/Schema/SchemaICAL.ics). Sammanfattningarna finns även som [webbsida](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/Analys/forelasningar/).
+
+| Datum | Tema | Kort om innehållet | Läs mer |
+|---|---|---|---|
+| 10 november 2026 | Introduktion: upplägg, litteratur och dokument | Ingen sammanfattning av hela träffen. En av introduktionsbilderna, om Industry 4.0–6.0 och generativ AI, är analyserad. | [Analys av bilden](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/Analys/kursens-ai-introduktion-och-generativ-ai.md) |
+| 1 december 2026 | Vilken data har du, hur använder du den och hur skulle du vilja använda den? | Kartlägg dataflöden i stället för att inventera verktyg. Vad bra data är, informationsklassning, RAG (språkmodellen får hämta ur egna dokument) och att verksamheten ansvarar för datan medan IT ansvarar för tekniken. | [Sammanfattning](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/Analys/forelasningar/forelasning-261201-data.md) |
+| 15 december 2026 | AI-verktyg och praktiska tillämpningar, gästföreläsare Martin Ågren | Skillnaden mellan AI-assistent, AI-agent, AI-automation och automation utan AI. Verktyg som ChatGPT, Claude, Copilot och NotebookLM, lokala modeller och systemprompter. | [Sammanfattning](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/Analys/forelasningar/forelasning-261215-verktyg.md) |
+| 5 januari 2027 (kommande) | Redovisning | En kort presentation per deltagare, 1–3 bilder och högst 3,5 minuter, med inspiration från uppgift 1 eller 2. Fri diskussion mot slutet. | [Mitt bildspel](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov-vindkraftskalkyler/bildspel/) |
+
+Kursschemat har också tre teman med inlämningsdatum men utan föreläsning: AI-inventering och handlingsplan (16 november), nytta, etik, juridik och hållbarhet (7 december) och ledarskap, förändring och kompetens (21 december).
 
 ## Examination och kursupplägg
 
@@ -75,6 +84,7 @@ Slutdokumentet byggs i Word från kursledningens mall. Kursens uppgiftsinstrukti
 - `Bilder/` – kursrelaterade bilder. Föreläsningsbilder ligger i en mapp per datum (`ÅÅMMDD`).
 - `Analys/forelasningar/` – sammanfattningar av föreläsningar, även som [webbsida](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/Analys/forelasningar/):
   - [2026-12-01: data för AI i den egna organisationen](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/Analys/forelasningar/forelasning-261201-data.md)
+  - [2026-12-15: AI-verktyg och praktiska tillämpningar](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/Analys/forelasningar/forelasning-261215-verktyg.md)
 - `kursplan/` – kursplan och kursdokument.
 - `kursplattform/` – skärmbild från kursens Canvas-plattform: [AI101A HT26 i Canvas](kursplattform/kursplattform.jpg).
 - [`litteratur/`](litteratur/) – litteratur, källor och analyser:
