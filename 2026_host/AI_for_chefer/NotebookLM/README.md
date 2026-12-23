@@ -46,7 +46,7 @@ Arbetsgången steg för steg, med vem som gör vad, står i [arbetssatt-ljudfil.
 | [notebooklm-podd-handlingsplan-delprov2.md](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/NotebookLM/notebooklm-podd-handlingsplan-delprov2.md) | Instruktion, inledning, kontrollista, Spotify-text och publiceringssteg |
 | [transkribering-podd-handlingsplan.md](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/NotebookLM/transkribering-podd-handlingsplan.md) | Maskinell utskrift av ljudfilen |
 | [jamforelse-podd-handlingsplan.md](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/NotebookLM/jamforelse-podd-handlingsplan.md) | Avvikelser mellan podden och planen |
-| [arbetssatt-ljudfil.md](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/NotebookLM/arbetssatt-ljudfil.md) | Arbetssättet i nio steg |
+| [arbetssatt-ljudfil.md](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/NotebookLM/arbetssatt-ljudfil.md) | Arbetssättet, och hur man transkriberar: olika sätt, kommandot och tokens |
 | [AI-policy_för_Skånes_vindkraftskalkyler.m4a](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/NotebookLM/AI-policy_f%C3%B6r_Sk%C3%A5nes_vindkraftskalkyler.m4a) | Ljudfilen från NotebookLM |
 | [avsnittsbild-podd-handlingsplan.png](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/NotebookLM/avsnittsbild-podd-handlingsplan.png) | Bild till avsnittet, 3000 × 3000 pixlar |
 | [notebooklm-prompt-ai101a-litteraturpodd.md](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/NotebookLM/notebooklm-prompt-ai101a-litteraturpodd.md) | Instruktion för en tidigare tänkt podd om kurslitteraturen |
