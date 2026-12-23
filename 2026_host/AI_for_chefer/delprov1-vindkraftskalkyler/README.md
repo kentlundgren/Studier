@@ -9,10 +9,10 @@ Arbetsmaterial för delprov 1 (1,5 hp) i kursen AI för chefer och ledare (AI101
 | Vill du | Gå till |
 |---|---|
 | få överblick i 15 bilder | [bildspelet](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov1-vindkraftskalkyler/bildspel/): så kan man göra en inventering, och så har jag gjort |
-| läsa rapportutkastet | [utkast-5a.md](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/Analys/delprov1-vindkraftskalkyler/utkast-5a.md), aktuell arbetsversion |
+| läsa den inlämnade rapporten | [PDF, daterad 6 december 2026](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/Analys/delprov1-vindkraftskalkyler/Kent_Lundgren_261206.pdf) |
 | se alla utkast och arbetsanteckningar | [Analys/delprov1-vindkraftskalkyler](https://github.com/kentlundgren/Studier/tree/main/2026_host/AI_for_chefer/Analys/delprov1-vindkraftskalkyler) |
 
-Utkasten är arbetsmaterial och ingen färdig rapport.
+Utkasten är arbetsmaterial. Den inlämnade rapporten är PDF:en.
 
 ## Innehåll i mappen
 

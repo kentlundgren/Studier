@@ -12,7 +12,7 @@ Höstterminen 2026.
 
 | Del | Läge | Läs eller lyssna |
 |---|---|---|
-| Delprov 1, analys | Rapporten klar 6 december | [PDF](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/Analys/delprov1-vindkraftskalkyler/Kent_Lundgren_261206.pdf) · [bildspel](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov1-vindkraftskalkyler/bildspel/) |
+| Delprov 1, analys | Inlämnad | [PDF](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/Analys/delprov1-vindkraftskalkyler/Kent_Lundgren_261206.pdf) · [bildspel](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov1-vindkraftskalkyler/bildspel/) |
 | Delprov 2, handlingsplan | Inlämnad | [PDF](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/Analys/delprov2/Kent_Lundgrens_AI_handlingsplan_G_04_261223.pdf) · [bildspel](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov2-vindkraftskalkyler/bildspel/) |
 | Delprov 2, podd (VG) | Ljudfilen inlämnad och avsnittet publicerat | [Spotify](https://open.spotify.com/episode/5Eq0KD2xUkIxFNaZGnWJM5) · [hur den kom till](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/NotebookLM/README.md) · [transkribering](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/NotebookLM/transkribering-podd-handlingsplan.md) |
 | Quiz 1–3 | Alla gjorda | [Resultat](#quizresultat) |
