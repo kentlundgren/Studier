@@ -15,7 +15,7 @@ metadata:
   skript: md2mall.py i samma mapp
 ---
 
-# Skriv enligt mall (v1.1, 2026-11-21)
+# Skriv enligt mall (v1.2, 2026-12-22)
 
 *Senast uppdaterad: 2026-11-21 (svensk tid, Stockholm)*
 
@@ -72,6 +72,17 @@ storlek om inte `--table-size` anges. Utkastets markdown ska ha `## Sammanfattni
 `### …` för underrubriker och en rad `**Undertitel:** …`. Byt `--stop-at` om utkastet har ett avslutande arbetsavsnitt med annat namn.
 Skriptet skriver filen bredvid utkastet med samma namn och ändelsen `.docx`, om inte Kent säger annat.
 
+## Tabeller och figurer
+
+Mallens eller uppdragsgivarens anvisning gäller först. Säger den inget:
+
+- **Tabeller** har nummer och rubrik **ovanför** tabellen.
+- **Figurer** (bilder, diagram, skärmbilder) har nummer och figurtext **nedanför** figuren.
+- Tabeller och figurer numreras var för sig (Tabell 1, 2 … och Figur 1, 2 …), skrivs med samma skiljetecken och hänvisas till i texten med numret.
+- Ange källa vid figurer och tabeller, och använd bara bilder som får användas.
+
+Grund: [Chalmers skrivguide, ”Figurer och tabeller”](https://writing.chalmers.se/chalmers-skrivguide/en-vetenskaplig-rapport/934-2/). Referensstilen kan kräva något annat: i APA 7 står nummer och rubrik ovanför även för figurer ([Purdue OWL](https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/apa_tables_and_figures.html)).
+
 ## 6. Mät och kontrollera i Word
 
 Skriptet uppdaterar inte innehållsförteckning, fält eller sidantal. Öppna filen i Word (COM i PowerShell) och:
@@ -85,6 +96,7 @@ Skriptet uppdaterar inte innehållsförteckning, fält eller sidantal. Öppna fi
 
 - Rubrikerna är mallens, i mallens ordning, med eventuella tillägg angivna i avvikelselistan.
 - Tabellkolumnerna är mallens.
+- Tabellrubriker står ovanför och figurtexter nedanför, om inte mallen eller referensstilen säger annat.
 - Framsidan har titel, undertitel, författare, sammanfattning (inom ordgränsen) och ämnesord (inom antalet).
 - Sidnummer, sidfot och typsnitt är mallens, inte våra.
 - Arbetsmarkeringar (`[KENT: …]`, läsanvisningar, processnoteringar) är borta i den slutliga inlämningsversionen.
@@ -99,6 +111,8 @@ Skriptet uppdaterar inte innehållsförteckning, fält eller sidantal. Öppna fi
 - Placering (regel 4 i `kent-meta-regler-for-code`): den fullständiga skillen och skriptet ligger här, i Studier-repots `.claude/skills/`, så att de syns på GitHub och följer med kursarbetet. En tunn pekare i `~/.claude/skills/kent-skriv-enligt-mall/` gör att skillen också hittas i andra projekt. Innehållet finns bara här.
 
 ## Uppdateringslogg
+
+- 2026-12-22 (v1.2, Code): nytt avsnitt "Tabeller och figurer" (placering, numrering, källa) och en punkt i kontrollen före leverans.
 
 - 2026-11-21 (v1.1, Code): Flyttad till Studier-repots `.claude/skills/` med global pekare (regel 4). Innehållet är oförändrat. Rangordning mellan mallar, läs-och-jämför-steg, avvikelselista, skriptet `md2mall.py`, mätning i Word och kontroll före leverans. Utlöst av delprov 1 i AI101A (HKR), där utkasten först byggdes med Kents Word-standard i stället för kursledningens mall.
 
