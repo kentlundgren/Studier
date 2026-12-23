@@ -182,6 +182,7 @@ blockquote footer { font-size: 14px; }
 }
 
 .version { margin-top: 24px; font-size: 13px; text-align: center; opacity: .7; }
+.version a { color: inherit; }
 .corner {
   position: fixed;
   bottom: 14px;
