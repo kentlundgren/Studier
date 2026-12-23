@@ -9,6 +9,7 @@ Tre bilder som knyter ihop [inventeringen](https://kentlundgren.github.io/Studie
 | [index.html](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov-vindkraftskalkyler/bildspel/index.html) | Bildspelet |
 | [bildspel.css](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/delprov-vindkraftskalkyler/bildspel/bildspel.css) | Gemensam stil, används även av delprov 2 |
 | [bildspel.js](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/delprov-vindkraftskalkyler/bildspel/bildspel.js) | Gemensam bläddring, används även av delprov 2 |
+| [og.png](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov-vindkraftskalkyler/bildspel/og.png) | Bilden som visas när länken delas |
 
 ## Repo
 

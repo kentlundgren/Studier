@@ -9,6 +9,7 @@
 | [index.html](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov2-vindkraftskalkyler/bildspel/index.html) | Bildspelet |
 | [jul.css](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/delprov2-vindkraftskalkyler/bildspel/jul.css) | Julpyntets stil |
 | [jul.js](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/delprov2-vindkraftskalkyler/bildspel/jul.js) | Julpyntet, på till och med annandag jul 2026 och sedan med knappen |
+| [og.png](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov2-vindkraftskalkyler/bildspel/og.png) | Bilden som visas när länken delas |
 
 ## Repo
 
