@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<!-- Bildspel: från AI-inventering till AI-handlingsplan (AI101A, båda delproven).
+     UPPDATERING 2026-12-23: första versionen. Version 1.0. -->
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Från AI-inventering till AI-handlingsplan</title>
+<link rel="stylesheet" href="bildspel.css">
+</head>
+<body>
+<header>
+<h1>Från AI-inventering till AI-handlingsplan</h1>
+<p class="status">Tidigt utkast inför 5 januari 2027. AI för chefer och ledare, med vindkraftskalkyler som exempel.</p>
+<nav class="steps" aria-label="Avsnitt">
+<ol>
+  <li><a href="#bild-1">Inventering</a></li>
+  <li><a href="#bild-2">Handlingsplan</a></li>
+  <li><a href="#bild-3">Diskussion</a></li>
+</ol>
+</nav>
+</header>
+<main>
+<section class="slide gen" id="bild-1" data-steg="0">
+<p class="eyebrow">1 av 3 · AI-inventering</p>
+<h2>Var står vi?<a class="anchor" href="#bild-1" aria-label="Länk till bilden">#</a></h2>
+<p class="lead">Kartlägg en process innan du planerar något.</p>
+<div class="cols">
+<div class="col">
+<h3>Bör vara med</h3>
+<ul>
+  <li>Process och ansvar</li>
+  <li>Användningar: prövat och idéer</li>
+  <li>Nytta och risk för varje</li>
+</ul>
+</div>
+<div class="col">
+<h3>Kan vara med</h3>
+<ul>
+  <li>Mognad och kompetens</li>
+  <li>Informell användning</li>
+</ul>
+</div>
+<div class="col">
+<h3>Ska det vara med?</h3>
+<ul>
+  <li>Verktyg och modellnamn</li>
+  <li>Sådant ingen har provat</li>
+</ul>
+</div>
+</div>
+<p class="note">Mitt exempel: <a href="https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov1-vindkraftskalkyler/bildspel/#bild-2">kalkyler för vindkraftens ekonomi</a>.</p>
+</section>
+<section class="slide mine" id="bild-2" data-steg="1">
+<p class="eyebrow">2 av 3 · AI-handlingsplan</p>
+<h2>Vad gör vi, och i vilken ordning?<a class="anchor" href="#bild-2" aria-label="Länk till bilden">#</a></h2>
+<p class="lead">Planen väljer ur inventeringen.</p>
+<div class="cols">
+<div class="col">
+<h3>Bör vara med</h3>
+<ul>
+  <li>Få åtgärder i ordning</li>
+  <li>Ansvarig, tid och uppföljning</li>
+  <li>Mänsklig kontroll och stopp</li>
+</ul>
+</div>
+<div class="col">
+<h3>Kan vara med</h3>
+<ul>
+  <li>En beslutsmodell som OODA-loopen</li>
+  <li>AI-policy och fördjupning</li>
+</ul>
+</div>
+<div class="col">
+<h3>Ska det vara med?</h3>
+<ul>
+  <li>Det vi väljer bort</li>
+  <li>Energi och vatten</li>
+</ul>
+</div>
+</div>
+<p class="note">Mitt exempel: <a href="https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov2-vindkraftskalkyler/bildspel/#bild-10">fyra åtgärder, först dokumentation och kontroll</a>.</p>
+</section>
+<section class="slide next" id="bild-3" data-steg="2">
+<p class="eyebrow">3 av 3 · Diskussion</p>
+<h2>Vad bör, kan och ska vara med?<a class="anchor" href="#bild-3" aria-label="Länk till bilden">#</a></h2>
+<p class="lead">Det finns en struktur att börja från, och mycket att tycka olika om.</p>
+<ul>
+  <li>Vad måste finnas för att du ska kalla det en plan?</li>
+  <li>Vad skulle du stryka i en liten organisation?</li>
+  <li>Hur ofta ska inventeringen göras om?</li>
+  <li>Vem granskar det AI har varit med och tagit fram?</li>
+</ul>
+<p class="note">Fördjupning: <a href="https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov1-vindkraftskalkyler/bildspel/">inventeringen i sju steg</a> och <a href="https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov2-vindkraftskalkyler/bildspel/">handlingsplanen i sex steg</a>.</p>
+</section>
+</main>
+<div class="controls">
+<button type="button" id="prev">‹ Föregående</button>
+<span id="nr" aria-live="polite"></span>
+<button type="button" id="next">Nästa ›</button>
+<button type="button" id="allBtn" aria-pressed="false">Visa alla</button>
+</div>
+<footer>Version 1.0 · 2026-12-23 · Kent Lundgren</footer>
+<a class="gh-mini" href="https://github.com/kentlundgren/Studier/tree/main/2026_host/AI_for_chefer/delprov-vindkraftskalkyler/bildspel" target="_blank" rel="noopener" aria-label="Sidan på GitHub" title="GitHub">{ }</a>
+<button type="button" class="corner" id="techBtn" aria-label="Tekniköversikt">&lt;/&gt; teknik</button>
+<div class="modal-overlay" id="modal">
+<div class="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
+<button type="button" class="modal-close" id="close" aria-label="Stäng">×</button>
+<h2 id="mt">Hur den här sidan är byggd</h2>
+<h3>Tekniken</h3>
+<p>HTML, CSS och JavaScript utan bibliotek. Ingen data skickas från sidan.
+Adressen slutar på bildens nummer, och ett klick på rubriken kopierar länken.
+Bläddra med pilarna, mellanslag, siffror eller svep. F ger helskärm.</p>
+<h3>Metoden</h3>
+<p>Tre bilder för en kort presentation. Indelningen i bör, kan och ska det vara med är mina egna förslag att diskutera. Fördjupningen finns i de två längre bildspelen.</p>
+</div>
+</div>
+<script src="bildspel.js"></script>
+</body>
+</html>

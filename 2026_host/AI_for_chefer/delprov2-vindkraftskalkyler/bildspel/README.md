@@ -1,0 +1,14 @@
+# Bildspel: AI-handlingsplan i sex steg
+
+- **Live:** [https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov2-vindkraftskalkyler/bildspel/](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov2-vindkraftskalkyler/bildspel/)
+
+13 bilder om delprov 2 i AI för chefer och ledare (AI101A). Bild 1–12 går i par, bild 13 är diskussionsfrågor. Stil och skript delas med det gemensamma bildspelet.
+
+| Fil | Vad den är |
+|---|---|
+| [index.html](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov2-vindkraftskalkyler/bildspel/index.html) | Bildspelet |
+
+## Repo
+
+- GitHub: https://github.com/kentlundgren/Studier
+- Lokal sökväg: `C:\Users\kentl\OneDrive\AI\Studier\2026_host\AI_for_chefer\delprov2-vindkraftskalkyler\bildspel`

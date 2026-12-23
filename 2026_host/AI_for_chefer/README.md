@@ -88,6 +88,10 @@ Slutdokumentet byggs i Word från kursledningens mall. Kursens uppgiftsinstrukti
   - [Bildspel: AI-inventering i sju steg](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov1-vindkraftskalkyler/bildspel/)
   - [Aktuellt arbetsutkast 5a: analys av ett AI-tillämpningsområde](Analys/delprov1-vindkraftskalkyler/utkast-5a.md) – den sammanhållna rapportversionen som utvecklas vidare enligt PRD:n och arbetsguiden.
 - `delprov2-handlingsplan/` – arbete med handlingsplan för Skånes vindkraftsakademi.
+- `delprov2-vindkraftskalkyler/`
+  - [Bildspel: AI-handlingsplan i sex steg](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov2-vindkraftskalkyler/bildspel/)
+- `delprov-vindkraftskalkyler/` – det som knyter ihop båda delproven.
+  - [Bildspel: från AI-inventering till AI-handlingsplan](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov-vindkraftskalkyler/bildspel/)
 
 ### Litteraturens läs-spår
 
