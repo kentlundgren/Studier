@@ -58,3 +58,22 @@ Håll dig till källan:
 > Här är mitt poddavsnitt. Samtalet är skapat med Google NotebookLM med den inlämnade handlingsplanen som enda källa, och jag har lyssnat igenom och kontrollerat det mot planen. Inledningen har jag spelat in själv. Avsnittet finns även på Spotify: [länk]
 
 Skicka kommentaren först när du har lyssnat och kontrollerat. Spelar du inte in någon inledning, stryk den meningen.
+
+## Så publiceras avsnittet på Spotify
+
+Ljudfilen: [AI-policy_för_Skånes_vindkraftskalkyler.m4a](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/NotebookLM/AI-policy_f%C3%B6r_Sk%C3%A5nes_vindkraftskalkyler.m4a) (22 minuter, AAC, mono, 16 MB). Spotify tar emot M4A, MP3 och WAV.
+
+**Före uppladdning:** lyssna igenom hela filen med kontrollistan ovan. Ska en egen inledning med, sätt ihop den med filen först.
+
+1. Gå till [Spotify for Creators](https://creators.spotify.com/pod/show/5haU3OgZTLS2d18XySVdq0/podcast/distribution) och kontrollera att programmet #AIpodd är valt.
+2. Klicka på **Create** i vänstermenyn. Du kommer till [Skapa avsnitt](https://creators.spotify.com/pod/show/5haU3OgZTLS2d18XySVdq0/episode/wizard), med stegen Ladda upp, Information och Granska.
+3. **Ladda upp:** klicka på **Välj en fil** eller dra in ljudfilen. Vänta tills den har behandlats.
+4. **Information:** fyll i titel och beskrivning (se ”Text till Spotify” ovan) och gör valen under innehållskontrollen. Säsong, avsnittsnummer och egen avsnittsbild är frivilliga.
+5. **Granska:** välj att publicera nu eller schemalägg ett datum. Kontrollera titel och beskrivning en gång till och publicera.
+6. Öppna avsnittet på [programsidan](https://open.spotify.com/show/5haU3OgZTLS2d18XySVdq0), spela en bit och kopiera avsnittets länk. Det kan ta upp till ett dygn innan det syns överallt.
+7. Ladda upp ljudfilen i [Canvas](https://hkr.instructure.com/courses/9408/assignments/114855) och klistra in länken i kommentaren.
+
+Vill du spara utan att publicera: klicka på krysset uppe till höger, så ligger avsnittet kvar som utkast.
+
+**Källor:** stegen 2 och 3 bygger på Kents skärmbilder 2026-12-23. Resten bygger på Spotifys hjälpsida [Publishing audio episodes](https://support.spotify.com/us/creators/article/publishing-audio-episodes/) (hämtad 2026-12-23), som använder de engelska namnen Details och Content checks. De senare stegen är inte prövade här, så knappar kan heta något annat.
+
