@@ -8,6 +8,8 @@ här är beslut *av dagsläget* – de får omprövas. Stabila konventioner bor 
 
 ## 2026-12-23
 
+- **AI101A delprov 2 – poddavsnittet inlämnat.** Kent har lämnat in ljudfilen
+  (NotebookLM-samtalet om handlingsplanen). Delprov 2 är därmed inlämnat.
 - **AI101A delprov 2 – handlingsplanen inlämnad.** Inlämnad version:
   [G_04 som PDF, 16 sidor](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/Analys/delprov2/Kent_Lundgrens_AI_handlingsplan_G_04_261223.pdf).
 - **Kvar: podden** ([uppgiften i Canvas](https://hkr.instructure.com/courses/9408/assignments/114855), förfaller 5 januari 2027

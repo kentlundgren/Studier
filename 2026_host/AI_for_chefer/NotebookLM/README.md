@@ -14,7 +14,7 @@ Uppgiften i [Canvas](https://hkr.instructure.com/courses/9408/assignments/114855
 - [x] Avsnittsbild och text till Spotify framtagna
 - [x] Ljudfilen [transkriberad](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/NotebookLM/transkribering-podd-handlingsplan.md) och [jämförd med planen](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/NotebookLM/jamforelse-podd-handlingsplan.md)
 - [x] [Avsnittet publicerat](https://open.spotify.com/episode/5Eq0KD2xUkIxFNaZGnWJM5) på [#AIpodd](https://open.spotify.com/show/5haU3OgZTLS2d18XySVdq0)
-- [ ] Ljudfilen inlämnad i Canvas
+- [x] Ljudfilen inlämnad i Canvas
 
 ### Så har det gått till
 
