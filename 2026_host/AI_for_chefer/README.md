@@ -47,7 +47,7 @@ Kursen består av två delprov om **1,5 hp vardera**. Quizpoängen ingår i resp
 | **Delprov 1 – analys (1,5 hp)** | Skriftlig analys av ett AI-tillämpningsområde. Quiz 1 och 2: **0,25 hp vardera**; analysarbetet: resterande **1,0 hp**. | För G: avgränsa ett verksamhetsområde, beskriva minst två AI-användningar och resonera om nytta, risker och kompetens. VG kräver dessutom strategisk analys, välgrundade prioriteringar och en tydlig avvägning mellan nytta, risk, etik och verksamhetsmål. |
 | **Delprov 2 – handlingsplan (1,5 hp)** | Projektarbete med handlingsplan för verksamheten. Quiz 3: **0,5 hp**; handlingsplanen: resterande **1,0 hp**. | Planen ska bygga vidare på en AI-inventering och innehålla en fördjupad fråga i en bilaga på 1–2 sidor. För VG ingår även en podd som genererats från textdokumentet. |
 
-**Läget för delprov 2 (2026-12-23):** [handlingsplanen är inlämnad](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/Analys/delprov2/Kent_Lundgrens_AI_handlingsplan_G_04_261223.pdf). Kvar är [podden](https://hkr.instructure.com/courses/9408/assignments/114855), som förfaller 5 januari 2027 kl. 23.59.
+**Läget för delprov 2 (2026-12-23):** [handlingsplanen är inlämnad](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/Analys/delprov2/Kent_Lundgrens_AI_handlingsplan_G_04_261223.pdf). [Podden är publicerad](https://open.spotify.com/episode/5Eq0KD2xUkIxFNaZGnWJM5). Kvar är att [lämna in den i Canvas](https://hkr.instructure.com/courses/9408/assignments/114855) senast 5 januari 2027 kl. 23.59.
 
 
 

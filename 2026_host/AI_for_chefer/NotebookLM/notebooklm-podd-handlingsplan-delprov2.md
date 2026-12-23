@@ -69,11 +69,13 @@ https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov2-vindkraf
 
 ## Kommentar i Canvas
 
-> Här är mitt poddavsnitt. Samtalet är skapat med Google NotebookLM med den inlämnade handlingsplanen som enda källa, och jag har lyssnat igenom och kontrollerat det mot planen. Inledningen har jag spelat in själv. Avsnittet finns även på Spotify: [länk]
+> Här är mitt poddavsnitt. Samtalet är skapat med Google NotebookLM med den inlämnade handlingsplanen som enda källa, och jag har lyssnat igenom och kontrollerat det mot planen. Inledningen har jag spelat in själv. Avsnittet finns även på Spotify: https://open.spotify.com/episode/5Eq0KD2xUkIxFNaZGnWJM5
 
 Skicka kommentaren först när du har lyssnat och kontrollerat. Spelar du inte in någon inledning, stryk den meningen.
 
 ## Så publiceras avsnittet på Spotify
+
+**Publicerat:** [avsnittet på Spotify](https://open.spotify.com/episode/5Eq0KD2xUkIxFNaZGnWJM5).
 
 Ljudfilen: [AI-policy_för_Skånes_vindkraftskalkyler.m4a](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/NotebookLM/AI-policy_f%C3%B6r_Sk%C3%A5nes_vindkraftskalkyler.m4a) (22 minuter, AAC, mono, 16 MB). Spotify tar emot M4A, MP3 och WAV.
 

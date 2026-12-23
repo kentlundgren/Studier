@@ -12,6 +12,7 @@ här är beslut *av dagsläget* – de får omprövas. Stabila konventioner bor 
   [G_04 som PDF, 16 sidor](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/Analys/delprov2/Kent_Lundgrens_AI_handlingsplan_G_04_261223.pdf).
 - **Kvar: podden** ([uppgiften i Canvas](https://hkr.instructure.com/courses/9408/assignments/114855), förfaller 5 januari 2027
   kl. 23.59). Planen är att göra den i NotebookLM.
+- **Podden publicerad** på [Spotify](https://open.spotify.com/episode/5Eq0KD2xUkIxFNaZGnWJM5). Inlämningen i Canvas återstår.
 
 ## 2026-10-28
 
