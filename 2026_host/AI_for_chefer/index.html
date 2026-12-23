@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<!-- UPPDATERING 2026-12-23: första versionen. Version 1.0. -->
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vindresan genom AI101A</title>
+<meta name="description" content="En höst med AI, vindkraftskalkyler och en mycket ivrig praktikant.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sv_SE">
+<meta property="og:title" content="Vindresan genom AI101A">
+<meta property="og:description" content="En höst med AI, vindkraftskalkyler och en mycket ivrig praktikant.">
+<meta property="og:url" content="https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/">
+<meta property="og:image" content="https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vindresan genom AI101A, med tecknade vindkraftverk och en robot">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vindresan genom AI101A">
+<meta name="twitter:description" content="En höst med AI, vindkraftskalkyler och en mycket ivrig praktikant.">
+<meta name="twitter:image" content="https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/og.png">
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<nav class="smulor" aria-label="Brödsmulor">
+  <ol>
+    <li><a href="https://github.com/kentlundgren/Studier">Studier</a></li>
+    <li aria-current="page">AI101A</li>
+  </ol>
+</nav>
+
+<header class="hero">
+  <svg viewBox="0 0 800 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <rect width="800" height="300" fill="#cfe8fb"/>
+    <circle cx="690" cy="62" r="34" fill="#ffd76a"/>
+    <path d="M0 215 Q180 160 380 205 T800 190 V300 H0 Z" fill="#9fcf8a"/>
+    <path d="M0 250 Q220 215 470 252 T800 238 V300 H0 Z" fill="#6fb36a"/>
+    <path d="M330 300 Q360 262 430 250 T470 212" stroke="#e9e1cf" stroke-width="22" fill="none"/>
+    <g fill="#f4f7fa">
+      <path d="M117 214 L121 110 L127 110 L131 214 Z"/>
+      <path d="M657 208 L660 128 L666 128 L669 208 Z"/>
+      <path d="M565 196 L567 144 L571 144 L573 196 Z"/>
+    </g>
+    <g transform="translate(124 110)"><g class="rotor">
+      <path d="M-4 0 L0 -72 L5 0 Z"/>
+      <path d="M-4 0 L0 -72 L5 0 Z" transform="rotate(120)"/>
+      <path d="M-4 0 L0 -72 L5 0 Z" transform="rotate(240)"/>
+    </g></g>
+    <g transform="translate(663 128)"><g class="rotor sakta">
+      <path d="M-3 0 L0 -54 L4 0 Z"/>
+      <path d="M-3 0 L0 -54 L4 0 Z" transform="rotate(120)"/>
+      <path d="M-3 0 L0 -54 L4 0 Z" transform="rotate(240)"/>
+    </g></g>
+    <g transform="translate(569 144)"><g class="rotor">
+      <path d="M-2 0 L0 -36 L3 0 Z"/>
+      <path d="M-2 0 L0 -36 L3 0 Z" transform="rotate(120)"/>
+      <path d="M-2 0 L0 -36 L3 0 Z" transform="rotate(240)"/>
+    </g></g>
+    <path d="M298 212 L299 166 L303 166 L305 212 Z" fill="#f4f7fa"/>
+    <g transform="translate(301 166)"><g class="rotor">
+      <path d="M-2 0 L0 -32 L3 0 Z"/>
+      <path d="M-2 0 L0 -32 L3 0 Z" transform="rotate(120)"/>
+      <path d="M-2 0 L0 -32 L3 0 Z" transform="rotate(240)"/>
+    </g></g>
+  </svg>
+  <div class="rubrik">
+    <h1 id="start">Vindresan genom AI101A</h1>
+    <p>En höst med AI, vindkraftskalkyler och en mycket ivrig praktikant.</p>
+  </div>
+</header>
+
+<main>
+  <p class="intro">Jag läste <strong>AI för chefer och ledare</strong>, 3 högskolepoäng på avancerad nivå vid
+  <a href="https://www.hkr.se/kai101a/">Högskolan Kristianstad</a>, på distans hösten 2026. Här är resan i sju
+  stationer. <strong>Tryck på figurerna</strong>, de har saker att säga.</p>
+
+  <ol class="karta" aria-label="Stationer">
+    <li><a href="#forelasningar">Föreläsningar</a></li>
+    <li><a href="#quiz">Quiz</a></li>
+    <li><a href="#inventering">Inventering</a></li>
+    <li><a href="#handlingsplan">Handlingsplan</a></li>
+    <li><a href="#podd">Podden</a></li>
+    <li><a href="#lardom">Lärdomen</a></li>
+    <li><a href="#mal">Målet</a></li>
+  </ol>
+
+  <div class="vag">
+
+    <section class="station">
+      <h2 id="forelasningar">1. Föreläsningar över Zoom</h2>
+      <div class="scen">
+        <button type="button" class="figur" data-figur="deltagare" aria-label="Deltagaren säger något">
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <path d="M22 118 Q24 72 60 72 Q96 72 98 118 Z" fill="#3b6ea5"/>
+            <circle cx="60" cy="46" r="25" fill="#f2c9a8"/>
+            <path d="M35 42 Q40 14 64 18 Q88 22 85 46 Q70 30 35 42 Z" fill="#8a8f98"/>
+            <g fill="none" stroke="#14222e" stroke-width="2.5">
+              <circle cx="50" cy="47" r="8"/><circle cx="72" cy="47" r="8"/><path d="M58 47 H64"/>
+              <path d="M50 61 Q61 68 72 61"/>
+            </g>
+            <path d="M14 118 L24 90 H96 L106 118 Z" fill="#c9d2dc"/>
+          </svg>
+        </button>
+        <p class="bubbla" id="b-deltagare" aria-live="polite">Hör ni mig? Jag tror att jag har mikrofonen avstängd.</p>
+      </div>
+      <ul>
+        <li><strong>10 november, introduktion.</strong> Bland annat Industry 4.0–6.0 och generativ AI, alltså AI som skapar text, bild eller kod.</li>
+        <li><strong>1 december, data.</strong> Kartlägg dataflöden hellre än att räkna verktyg. Verksamheten ansvarar för datan, IT för tekniken.</li>
+        <li><strong>15 december, verktyg.</strong> Skillnaden mellan AI-assistent, AI-agent, AI-automation och automation utan AI, med gästföreläsaren Martin Ågren.</li>
+      </ul>
+      <p class="mer"><a href="https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/Analys/forelasningar/">Sammanfattningar av föreläsningarna</a></p>
+    </section>
+
+    <section class="station">
+      <h2 id="quiz">2. Tre quiz och en bok</h2>
+      <div class="scen">
+        <button type="button" class="figur" data-figur="uggla" aria-label="Ugglan säger något">
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <path d="M30 40 L28 14 L48 28 Q60 24 72 28 L92 14 L90 40 Q100 62 92 86 Q80 108 60 108 Q40 108 28 86 Q20 62 30 40 Z" fill="#9a6b45"/>
+            <ellipse cx="60" cy="82" rx="22" ry="22" fill="#e9d2b0"/>
+            <circle cx="44" cy="50" r="15" fill="#fff"/><circle cx="76" cy="50" r="15" fill="#fff"/>
+            <circle cx="46" cy="52" r="6" fill="#14222e"/><circle cx="74" cy="52" r="6" fill="#14222e"/>
+            <path d="M54 62 L60 74 L66 62 Z" fill="#e8963a"/>
+            <rect x="34" y="100" width="52" height="14" rx="3" fill="#2f7d4a"/>
+          </svg>
+        </button>
+        <p class="bubbla" id="b-uggla" aria-live="polite">Fråga 1: Har du läst boken? Fråga 2: Helt säkert?</p>
+      </div>
+      <p>Quizen följde Paulina Modlitbas bok
+      <a href="https://www.nok.se/titlar/laromedel-b2/vad-fan-ska-vi-med-ai-till/4fca71ea-b8d7-4940-871a-332c9dc68acf">Vad fan ska vi med AI till?</a></p>
+      <ul>
+        <li><strong>Grunderna:</strong> vad är generativ AI?</li>
+        <li><strong>Igångsättningen:</strong> så kommer ni igång.</li>
+        <li><strong>Baksidan:</strong> skuggsidor, fallgropar och framtiden.</li>
+      </ul>
+    </section>
+
+    <section class="station">
+      <h2 id="inventering">3. Delprov 1: AI-inventeringen</h2>
+      <div class="scen">
+        <button type="button" class="figur" data-figur="controller" aria-label="Controllern säger något">
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <path d="M20 118 Q22 70 56 70 Q90 70 92 118 Z" fill="#46545f"/>
+            <path d="M52 72 L56 100 L62 72 Z" fill="#c62b36"/>
+            <circle cx="56" cy="44" r="25" fill="#f2c9a8"/>
+            <path d="M31 40 Q34 16 58 18 Q82 18 81 42 Q66 30 31 40 Z" fill="#8a8f98"/>
+            <circle cx="47" cy="45" r="3" fill="#14222e"/><circle cx="66" cy="45" r="3" fill="#14222e"/>
+            <path d="M46 57 Q56 65 67 57" stroke="#14222e" stroke-width="2.5" fill="none"/>
+            <circle cx="88" cy="80" r="17" fill="#e8f1fc" stroke="#1a3a5c" stroke-width="5"/>
+            <path d="M99 93 L113 110" stroke="#1a3a5c" stroke-width="8" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <p class="bubbla" id="b-controller" aria-live="polite">Vad finns, och vad har jag faktiskt prövat?</p>
+      </div>
+      <p>Mitt fall är AI-stöd för att bygga och förklara ekonomiska kalkyler om vindkraft, med Skånes
+      vindkraftsakademi som verksamhet. Två användningar har jag prövat i eget arbete:</p>
+      <ul>
+        <li>att utveckla och förklara kalkylscenarier, till exempel i
+          <a href="https://kentlundgren.github.io/Vindkraft/vindkraftskalkyl/vindkraftskalkyl.html">kalkylen med fem perspektiv</a></li>
+        <li>att analysera och förklara regler och olika aktörers perspektiv</li>
+      </ul>
+      <p>Ett AI-lager med förklaringar och en frågeguide med källor finns än så länge som idéer.</p>
+      <p class="mer"><a href="https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/Analys/delprov1-vindkraftskalkyler/Kent_Lundgren_261206.pdf">Rapporten (PDF)</a> ·
+      <a href="https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov1-vindkraftskalkyler/bildspel/">Bildspel i sju steg</a></p>
+    </section>
+
+    <section class="station bred">
+      <h2 id="handlingsplan">4. Delprov 2: handlingsplanen</h2>
+      <div class="scen">
+        <button type="button" class="figur" data-figur="granskare" aria-label="Ekonomen och juristen säger något">
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <path d="M2 118 Q4 76 32 76 Q60 76 62 118 Z" fill="#2f7d4a"/>
+            <path d="M58 118 Q60 76 88 76 Q116 76 118 118 Z" fill="#6b3f7a"/>
+            <circle cx="32" cy="52" r="21" fill="#f2c9a8"/><circle cx="88" cy="52" r="21" fill="#e0ac85"/>
+            <path d="M11 50 Q14 26 36 30 Q56 32 53 52 Q40 38 11 50 Z" fill="#5a3b1e"/>
+            <path d="M66 58 Q62 28 90 28 Q116 30 110 62 Q104 40 66 58 Z" fill="#2b2b2b"/>
+            <g fill="#14222e">
+              <circle cx="26" cy="53" r="2.6"/><circle cx="40" cy="53" r="2.6"/>
+              <circle cx="81" cy="53" r="2.6"/><circle cx="95" cy="53" r="2.6"/>
+            </g>
+            <path d="M25 64 H40 M80 64 H96" stroke="#14222e" stroke-width="2.5"/>
+          </svg>
+        </button>
+        <p class="bubbla" id="b-granskare" aria-live="polite">Ekonomen: Jag räknar för hand mot kända exempel.</p>
+      </div>
+      <p>Förslaget: akademin kan börja använda kalkyler som utvecklats med stöd av generativ AI. Beräkningarna
+      görs i en kontrollerbar kalkyl, och en människa granskar före publicering. Akademin har inte beslutat något.</p>
+
+      <h3 id="ooda">Vägen till valet</h3>
+      <p>Jag använde <a href="https://sv.wikipedia.org/wiki/OODA-loopen">OODA-loopen</a>, en beslutscykel
+      formulerad av den amerikanske flygvapenöversten John Boyd. Sedan börjar varvet om.</p>
+      <ol class="loop">
+        <li><strong>Observera</strong> Vad finns?</li>
+        <li><strong>Orientera</strong> Vad betyder det?</li>
+        <li><strong>Besluta</strong> Vad görs först?</li>
+        <li><strong>Handla</strong> Vem, när och hur?</li>
+      </ol>
+
+      <h3 id="perspektiv">Fyra par glasögon</h3>
+      <ul class="kort">
+        <li><strong>Värdeskapande</strong> Fler antaganden och konsekvenser blir synliga.</li>
+        <li><strong>Datastyrning</strong> Vad får modellen läsa, och vad får sparas?</li>
+        <li><strong>Etik och juridik</strong> Ett uträknat belopp är inget besked.</li>
+        <li><strong>Hållbarhet</strong> Vindkraften, och AI:ns egen el och vatten.</li>
+      </ul>
+
+      <h3 id="atgarder">Fyra åtgärder, i ordning</h3>
+      <ol>
+        <li>Dokumentera vad AI har föreslagit och vad jag har beslutat.</li>
+        <li>Inför en kontrollista för formler, antaganden, källor och kod, med ekonom och jurist som granskare.</li>
+        <li>Förankra ansvar, versionshantering och publiceringsregel.</li>
+        <li>Välj nästa utvecklingssteg efter användarnas behov och riskerna.</li>
+      </ol>
+
+      <h3 id="stopp">Fyra stoppskyltar</h3>
+      <ul class="stopp">
+        <li>Ingen publicering på akademins webbplats utan beslut av verksamhetsledaren.</li>
+        <li>Ingen inloggning eller lagring av användardata förrän dataskyddet är löst.</li>
+        <li>AI får inte avgöra någons rätt till ersättning.</li>
+        <li>Publiceringen pausas vid oförklarade avvikelser eller osäkra rättsliga påståenden.</li>
+      </ul>
+      <p class="mer"><a href="https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/Analys/delprov2/Kent_Lundgrens_AI_handlingsplan_G_04_261223.pdf">Handlingsplanen (PDF)</a> ·
+      <a href="https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov2-vindkraftskalkyler/bildspel/">Bildspel i sex steg</a></p>
+    </section>
+
+    <section class="station">
+      <h2 id="podd">5. Praktikanten får en mikrofon</h2>
+      <div class="scen">
+        <button type="button" class="figur" data-figur="robot" aria-label="Praktikanten säger något">
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <path d="M28 118 Q30 82 60 82 Q90 82 92 118 Z" fill="#8fa3b8"/>
+            <path d="M60 22 V10" stroke="#46545f" stroke-width="4"/>
+            <circle class="lampa" cx="60" cy="9" r="6" fill="#ff5a5a"/>
+            <rect x="30" y="22" width="60" height="56" rx="16" fill="#c9d6e3"/>
+            <circle cx="47" cy="46" r="9" fill="#fff"/><circle cx="73" cy="46" r="9" fill="#fff"/>
+            <circle cx="49" cy="47" r="4" fill="#14222e"/><circle cx="71" cy="47" r="4" fill="#14222e"/>
+            <path d="M44 62 Q60 76 76 62 Z" fill="#14222e"/>
+            <path d="M24 50 Q24 14 60 14 Q96 14 96 50" stroke="#2b2b2b" stroke-width="6" fill="none"/>
+            <rect x="18" y="40" width="14" height="24" rx="6" fill="#c62b36"/>
+            <rect x="88" y="40" width="14" height="24" rx="6" fill="#c62b36"/>
+          </svg>
+        </button>
+        <p class="bubbla" id="b-robot" aria-live="polite">Jag har skrivit tusen rader kod! Får jag publicera nu?</p>
+      </div>
+      <p>Handlingsplanen blev ett samtal på 22 minuter mellan två AI-genererade röster, gjort med NotebookLM.
+      Där liknas AI vid en ”briljant, blixtsnabb men totalt omdömeslös kalkylator-praktikant”.</p>
+      <p>Podden behövde själv granskas: <a href="https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/NotebookLM/jamforelse-podd-handlingsplan.md">jämförelsen med planen</a>
+      hittade påhittade exempel och att de fyra perspektiven hade fallit bort.</p>
+      <p class="mer"><a href="https://open.spotify.com/episode/5Eq0KD2xUkIxFNaZGnWJM5">Lyssna på Spotify</a> ·
+      <a href="https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/NotebookLM/README.md">Så gjordes podden</a></p>
+    </section>
+
+    <section class="station">
+      <h2 id="lardom">6. Det jag tar med mig</h2>
+      <blockquote>
+        <p>Steget från utforskare till utövare kräver mer eget arbete med instruktioner, granskningsrutiner och
+        dokumentation än ordet ”användare” antyder. Att få fram indata som är rimliga och rättvisa för olika
+        aktörer är svårare än att få fram koden.</p>
+        <footer>Ur min handlingsplan, reflektionen</footer>
+      </blockquote>
+      <p><em>Utforskare</em> och <em>utövare</em> är två steg på trappan för AI-mognad i Modlitbas bok.</p>
+    </section>
+
+    <section class="station">
+      <h2 id="mal">7. Målflaggan: 5 januari 2027</h2>
+      <div class="scen">
+        <button type="button" class="figur" data-figur="flagga" aria-label="Målflaggan säger något">
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <path d="M28 114 V10" stroke="#46545f" stroke-width="7" stroke-linecap="round"/>
+            <g class="fladder">
+              <path d="M32 14 H104 V62 H32 Z" fill="#fff" stroke="#14222e" stroke-width="2"/>
+              <path d="M32 14 h18 v16 h-18 Z M68 14 h18 v16 h-18 Z M50 30 h18 v16 h-18 Z M86 30 h18 v16 h-18 Z M32 46 h18 v16 h-18 Z M68 46 h18 v16 h-18 Z" fill="#14222e"/>
+            </g>
+          </svg>
+        </button>
+        <p class="bubbla" id="b-flagga" aria-live="polite">Högst 3,5 minuter. Klockan går!</p>
+      </div>
+      <p>Redovisningen på Zoom kl. 10–12: en till tre bilder och högst 3,5 minuter per deltagare.</p>
+      <p class="mer"><a href="https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov-vindkraftskalkyler/bildspel/">Från inventering till handlingsplan, tre bilder</a></p>
+    </section>
+
+  </div>
+
+  <p class="slut">Vill du gräva djupare? Allt material finns i
+  <a href="https://github.com/kentlundgren/Studier/tree/main/2026_host/AI_for_chefer">kursmappen på GitHub</a>.</p>
+
+  <button type="button" class="julknapp" id="julknapp" aria-pressed="false">Jul på</button>
+</main>
+
+<footer class="version">Version 1.0 · 2026-12-23 · Kent Lundgren</footer>
+<a class="corner corner-left" href="https://github.com/kentlundgren/Studier/tree/main/2026_host/AI_for_chefer" target="_blank" rel="noopener">{ } GitHub</a>
+<button type="button" class="corner corner-right" id="techBtn" aria-label="Tekniköversikt">&lt;/&gt; teknik</button>
+
+<div class="modal-overlay" id="modal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
+    <button type="button" class="modal-close" id="close" aria-label="Stäng">×</button>
+    <h2 id="mt">Hur den här sidan är byggd</h2>
+    <h3>Tekniken</h3>
+    <p>HTML, CSS och JavaScript utan bibliotek. Alla figurer är ritade i SVG direkt i koden. Ingen data skickas
+    från sidan, och valet av jul på eller av sparas bara i din webbläsare. Ett klick på en rubrik kopierar länken dit.</p>
+    <h3>Metoden</h3>
+    <p>Fakta kommer ur mina egna rapporter, föreläsningsanteckningar och poddens utskrift. Figurernas repliker är
+    påhittade för skojs skull. Upplägget, en resa med stationer, valde jag genom frågor och svar innan något byggdes.</p>
+  </div>
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
