@@ -1,0 +1,128 @@
+/* Julpynt för bildspelet om delprov 2.
+   UPPDATERING 2026-12-23: första versionen. */
+.jul-knapp { border-color: #b3232f; }
+.jul-only, .jul-himmel, .jul-mark, .jul-sno { display: none; }
+
+body.jul {
+  background: #10264a;
+}
+body.jul h1,
+body.jul .status,
+body.jul #nr,
+body.jul footer,
+body.jul .gh-mini {
+  color: #eef4ff;
+}
+body.jul .jul-only { display: flex; }
+
+/* Snön ligger bakom korten och täcker därför ingen text. */
+body.jul .jul-sno {
+  display: block;
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: -1;
+}
+.jul-sno i {
+  position: absolute;
+  top: -12px;
+  border-radius: 50%;
+  background: #fff;
+  animation: jul-fall linear infinite;
+}
+@keyframes jul-fall {
+  to { transform: translate(30px, 105vh); }
+}
+
+/* Himlen ovanför bilden: ljusslinga, släde och nissar som kikar fram. */
+body.jul .jul-himmel {
+  display: block;
+  position: relative;
+  height: 92px;
+  overflow: hidden;
+}
+.jul-slinga {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 16px;
+}
+.jul-slinga circle { animation: jul-blink 2.4s ease-in-out infinite; }
+.jul-slinga circle:nth-of-type(3n) { animation-delay: .8s; }
+.jul-slinga circle:nth-of-type(3n + 1) { animation-delay: 1.6s; }
+@keyframes jul-blink {
+  50% { opacity: .35; }
+}
+.jul-slade {
+  position: absolute;
+  top: 16px;
+  left: -340px;
+  width: 320px;
+  animation: jul-flyg 22s linear infinite;
+}
+@keyframes jul-flyg {
+  0% { left: -340px; transform: translateY(6px); }
+  20% { transform: translateY(-4px); }
+  40% { transform: translateY(5px); }
+  60% { left: 100%; transform: translateY(0); }
+  100% { left: 100%; }
+}
+.jul-nisse {
+  position: absolute;
+  bottom: -14px;
+  width: 44px;
+  transition: left .7s ease;
+}
+
+/* Snömarken under knapparna, med ett vindkraftverk med lampor. */
+body.jul .jul-mark {
+  display: block;
+  max-width: 980px;
+  margin: 10px auto 0;
+}
+.jul-mark svg { display: block; width: 100%; height: 130px; }
+.jul-rotor {
+  transform-origin: 0 0;
+  animation: jul-snurra 9s linear infinite;
+}
+@keyframes jul-snurra {
+  to { transform: rotate(360deg); }
+}
+
+.jul-replik {
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+.jul-replik svg { flex: 0 0 56px; width: 56px; }
+.jul-replik p {
+  margin: 0;
+  padding: 10px 14px;
+  border: 2px solid #b3232f;
+  border-radius: 14px;
+  font-size: 16px;
+}
+
+@media (max-width: 600px) {
+  body.jul .jul-himmel { height: 70px; }
+  .jul-slade { width: 220px; }
+  .jul-nisse { width: 32px; }
+  .jul-nisse:nth-of-type(n + 3) { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .jul-sno i { animation: none; top: 20%; }
+  .jul-slinga circle, .jul-rotor { animation: none; }
+  .jul-slade { animation: none; left: 8px; }
+  .jul-nisse { transition: none; }
+}
+@media print {
+  body.jul { background: #fff; }
+  body.jul h1, body.jul .status { color: #14222e; }
+  .jul-knapp,
+  body.jul .jul-sno,
+  body.jul .jul-himmel,
+  body.jul .jul-mark,
+  body.jul .jul-only { display: none; }
+}

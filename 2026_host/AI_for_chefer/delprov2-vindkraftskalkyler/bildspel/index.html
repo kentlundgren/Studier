@@ -1,13 +1,15 @@
 <!DOCTYPE html>
 <!-- Bildspel: AI-handlingsplan i sex steg (AI101A, delprov 2).
      UPPDATERING 2026-12-23: första versionen. Version 1.0.
-     UPPDATERING 2026-12-23: rad för att hoppa mellan de tre bildspelen. Version 1.1. -->
+     UPPDATERING 2026-12-23: rad för att hoppa mellan de tre bildspelen. Version 1.1.
+     UPPDATERING 2026-12-23: julpynt som går att slå på och av (jul.css, jul.js). Version 1.2. -->
 <html lang="sv">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI-handlingsplan i sex steg</title>
 <link rel="stylesheet" href="../../delprov-vindkraftskalkyler/bildspel/bildspel.css">
+<link rel="stylesheet" href="jul.css">
 </head>
 <body>
 <header>
@@ -325,7 +327,7 @@
 <button type="button" id="next">Nästa ›</button>
 <button type="button" id="allBtn" aria-pressed="false">Visa alla</button>
 </div>
-<footer>Version 1.1 · 2026-12-23 · Kent Lundgren</footer>
+<footer>Version 1.2 · 2026-12-23 · Kent Lundgren</footer>
 <a class="gh-mini" href="https://github.com/kentlundgren/Studier/tree/main/2026_host/AI_for_chefer/delprov2-vindkraftskalkyler/bildspel" target="_blank" rel="noopener" aria-label="Sidan på GitHub" title="GitHub">{ }</a>
 <button type="button" class="corner" id="techBtn" aria-label="Tekniköversikt">&lt;/&gt; teknik</button>
 <div class="modal-overlay" id="modal">
@@ -334,6 +336,7 @@
 <h2 id="mt">Hur den här sidan är byggd</h2>
 <h3>Tekniken</h3>
 <p>HTML, CSS och JavaScript utan bibliotek. Ingen data skickas från sidan.
+Julpyntet är ritat i SVG, och valet av jul på eller av sparas bara i din webbläsare.
 Adressen slutar på bildens nummer, och ett klick på rubriken kopierar länken.
 Bläddra med pilarna, mellanslag, siffror eller svep. F ger helskärm.</p>
 <h3>Metoden</h3>
@@ -343,5 +346,6 @@ och ska det vara med är mina egna förslag att diskutera. Innehållet bygger p�
 </div>
 </div>
 <script src="../../delprov-vindkraftskalkyler/bildspel/bildspel.js"></script>
+<script src="jul.js"></script>
 </body>
 </html>
