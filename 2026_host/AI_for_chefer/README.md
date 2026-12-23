@@ -38,6 +38,10 @@ Alla träffar är på Zoom kl. 10–12. Datum och teman följer [kursschemat](ht
 
 Kursschemat har också tre teman med inlämningsdatum men utan föreläsning: AI-inventering och handlingsplan (16 november), nytta, etik, juridik och hållbarhet (7 december) och ledarskap, förändring och kompetens (21 december).
 
+## Poddarbetet
+
+Hur podden om handlingsplanen kom till står i [README för NotebookLM-mappen](https://github.com/kentlundgren/Studier/tree/main/2026_host/AI_for_chefer/NotebookLM): uppgiften, arbetsgången, en beskrivning på meta-nivå och alla filer. Där finns också [transkriberingen](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/NotebookLM/transkribering-podd-handlingsplan.md).
+
 ## Examination och kursupplägg
 
 Kursen består av två delprov om **1,5 hp vardera**. Quizpoängen ingår i respektive delprovs 1,5 hp.
@@ -87,6 +91,7 @@ Slutdokumentet byggs i Word från kursledningens mall. Kursens uppgiftsinstrukti
 - `Analys/forelasningar/` – sammanfattningar av föreläsningar, även som [webbsida](https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/Analys/forelasningar/):
   - [2026-12-01: data för AI i den egna organisationen](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/Analys/forelasningar/forelasning-261201-data.md)
   - [2026-12-15: AI-verktyg och praktiska tillämpningar](https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/Analys/forelasningar/forelasning-261215-verktyg.md)
+- [`NotebookLM/`](https://github.com/kentlundgren/Studier/tree/main/2026_host/AI_for_chefer/NotebookLM) – poddar gjorda med NotebookLM, med underlag och arbetsgång.
 - `kursplan/` – kursplan och kursdokument.
 - `kursplattform/` – skärmbild från kursens Canvas-plattform: [AI101A HT26 i Canvas](kursplattform/kursplattform.jpg).
 - [`litteratur/`](litteratur/) – litteratur, källor och analyser:
