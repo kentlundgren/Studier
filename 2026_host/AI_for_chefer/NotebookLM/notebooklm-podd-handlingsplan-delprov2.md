@@ -49,9 +49,23 @@ Håll dig till källan:
 
 ## Text till Spotify
 
-**Titel:** AI-handlingsplan för vindkraftskalkyler
+**Titel:** AI-handlingsplan för Skånes vindkraftsakademi
 
-**Beskrivning:** Hur kan kalkyler för vindkraftens ekonomi, utvecklade med stöd av generativ AI, användas i en förening, och vem ska granska dem? Samtalet är AI-genererat med Google NotebookLM utifrån en handlingsplan av Kent Lundgren. Förslaget är inte beslutat av Skånes vindkraftsakademi.
+**Beskrivning:**
+
+```text
+Hur kan en förening börja använda kalkyler för vindkraftens ekonomi som utvecklats med stöd av generativ AI, och vem ska granska dem? Samtalet handlar om vad AI får hjälpa till med, vad människor måste besluta, fyra åtgärder i prioritetsordning och när en publicering ska stoppas.
+
+Samtalet är AI-genererat med Google NotebookLM, så rösterna är inte riktiga människor. Underlaget är en handlingsplan av Kent Lundgren. Den är ett förslag och har inte beslutats av Skånes vindkraftsakademi.
+
+Handlingsplanen (PDF):
+https://github.com/kentlundgren/Studier/blob/main/2026_host/AI_for_chefer/Analys/delprov2/Kent_Lundgrens_AI_handlingsplan_G_04_261223.pdf
+
+Bildspel om planen:
+https://kentlundgren.github.io/Studier/2026_host/AI_for_chefer/delprov2-vindkraftskalkyler/bildspel/
+```
+
+**Avsnittsbild:** [avsnittsbild-podd-handlingsplan.png](avsnittsbild-podd-handlingsplan.png), 3000 × 3000 pixlar. Laddas upp under ”Additional details” på informationssidan (episode artwork).
 
 ## Kommentar i Canvas
 
