@@ -1,5 +1,6 @@
 /* Gemensam stil för bildspelen om delprov 2 och om båda delproven.
-   UPPDATERING 2026-12-23: första versionen. */
+   UPPDATERING 2026-12-23: första versionen.
+   UPPDATERING 2026-12-23: raden med de tre bildspelen. */
 :root {
   --bg: #eef3f6;
   --card: #fff;
@@ -147,6 +148,25 @@ footer {
 }
 .modal h2 { font-size: 22px; }
 .modal-close { position: absolute; top: 8px; right: 10px; border: 0; font-size: 22px; }
+.decks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 4px 0 2px;
+  font-size: 14px;
+}
+.decks a {
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--card);
+  text-decoration: none;
+}
+.decks a[aria-current="page"] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fff;
+}
 @media (max-width: 600px) {
   footer { position: static; margin-top: 14px; }
   body { padding-bottom: 60px; font-size: 16px; }
@@ -156,6 +176,6 @@ footer {
   th:first-child, td:first-child { overflow-wrap: normal; hyphens: manual; }
 }
 @media print {
-  .corner, .gh-mini, .controls, .steps, footer { display: none; }
+  .corner, .gh-mini, .controls, .decks, .steps, footer { display: none; }
   .js .slide { display: block; break-inside: avoid; min-height: 0; }
 }
